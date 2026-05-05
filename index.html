@@ -1,0 +1,1390 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Chad Talent Cloud — Plateforme nationale des talents du Tchad : présentation du projet (emploi, certification des compétences, classement national, Innovation Hub et pilotage des données), sous supervision publique."
+    />
+    <meta name="theme-color" content="#0f172a" />
+    <title>Chad Talent Cloud — Plateforme nationale des talents du Tchad</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Typo : DM Sans en principal ; Cairo/Tajawal pour le lien « العربية » et tout contenu arabe résiduel. -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400;1,9..40,500&family=Tajawal:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="alternate" hreflang="fr" href="index.html" />
+    <link rel="alternate" hreflang="ar" href="ar.html" />
+  </head>
+  <body>
+    <!-- Phase 1 : drapeau Tchad + en-tête + hero + confiance -->
+    <header class="site-header" role="banner">
+      <div class="container site-header__inner">
+        <a class="brand" href="index.html" aria-label="Accueil — Plateforme nationale des talents du Tchad">
+          <span class="brand__mark" aria-hidden="true">CTC</span>
+          <span class="brand__text">
+            <span class="brand__name-ar" lang="fr">Plateforme nationale des talents du Tchad</span>
+            <span class="brand__name-en">Chad Talent Cloud</span>
+          </span>
+        </a>
+        <nav id="primary-nav" class="nav-main" aria-label="Navigation principale">
+          <a href="#vision">Vision</a>
+          <a href="#arcep-authority">ARCEP</a>
+          <a href="#modules">Modules</a>
+          <a href="#institutions-portal">Institutions</a>
+          <a href="#rollout">Déploiement</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <div class="site-header__actions">
+          <a
+            class="lang-switch"
+            href="ar.html"
+            hreflang="ar"
+            lang="ar"
+            aria-label="Consulter le site en arabe — النسخة العربية"
+            title="النسخة العربية"
+          >
+            <svg
+              class="lang-switch__icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="10" />
+              <path d="M2 12h20" />
+              <path
+                d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+              />
+            </svg>
+            <span class="lang-switch__label">العربية</span>
+          </a>
+          <a class="btn btn--primary site-header__cta" href="#user-journey">
+            <span class="site-header__cta-text site-header__cta-text--full">Rejoindre la plateforme</span>
+            <span class="site-header__cta-text site-header__cta-text--short" aria-hidden="true">Rejoindre</span>
+          </a>
+          <button
+            type="button"
+            class="nav-toggle"
+            id="nav-toggle"
+            aria-expanded="false"
+            aria-controls="primary-nav"
+            aria-label="Ouvrir le menu"
+          >
+            <span class="nav-toggle__bar" aria-hidden="true"></span>
+            <span class="nav-toggle__bar" aria-hidden="true"></span>
+            <span class="nav-toggle__bar" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
+
+    <main id="main">
+      <section id="hero" class="hero" aria-labelledby="hero-title">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <div class="container hero__grid">
+          <div class="hero__content">
+            <p class="hero__eyebrow">Plateforme nationale numérique — supervision publique</p>
+            <h1 id="hero-title" class="hero__title">
+              Les talents du Tchad… la force de l'État de demain
+            </h1>
+            <p class="hero__lead">
+              Une plateforme qui réunit emploi, évaluation, certification et soutien aux projets dans un
+              seul système :
+              <strong>un dispositif souverain de gestion du capital humain</strong> — bien plus qu'un
+              simple site d'emploi.
+            </p>
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="#discover">Découvrir la plateforme</a>
+              <a class="btn btn--ghost" href="#institutions-portal">Portail des institutions</a>
+            </div>
+            <blockquote id="vision" class="hero__quote" cite="#vision">
+              Transformer les talents tchadiens, aujourd'hui invisibles, en force nationale structurée au
+              service de l'économie numérique et du développement du pays.
+              <cite>— La vision</cite>
+            </blockquote>
+          </div>
+          <aside class="hero__panel" aria-labelledby="mission-panel">
+            <h2 id="mission-panel" class="hero__panel-title">Mission</h2>
+            <ul class="hero__panel-list">
+              <li>Révéler les talents sur tout le territoire tchadien</li>
+              <li>Certifier officiellement compétences et expériences</li>
+              <li>Mettre en relation talents, emplois et opportunités</li>
+              <li>Soutenir les projets et les idées numériques</li>
+              <li>Réduire le chômage et dynamiser l'économie</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section class="trust" aria-label="Repères de confiance">
+        <div class="container">
+          <div class="trust__inner">
+            <div class="trust__item">
+              <strong>Supervision publique</strong>
+              <span>Cadre officiel pour la certification des talents et des opportunités</span>
+            </div>
+            <div class="trust__item">
+              <strong>Certification officielle</strong>
+              <span>Diplômes, parcours et évaluation reconnus par la plateforme</span>
+            </div>
+            <div class="trust__item">
+              <strong>Lien avec l'emploi</strong>
+              <span>État, entreprises et mise en relation intelligente des talents</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="leadership-vision"
+        class="leadership-vision"
+        dir="ltr"
+        lang="fr"
+        aria-labelledby="leadership-vision-title"
+      >
+        <div class="container leadership-vision__inner">
+          <header class="leadership-vision__section-head">
+            <p class="leadership-vision__eyebrow">Plateforme nationale</p>
+            <h2 id="leadership-vision-title" class="leadership-vision__headline">
+              Vision de leadership
+              <span class="leadership-vision__headline-sub">Sous l'autorité du ministre</span>
+            </h2>
+          </header>
+
+          <div class="leadership-vision__grid">
+            <div class="leadership-vision__identity">
+              <figure class="leadership-vision__portrait">
+                <img
+                  src="images/minister-haliki-choua-mahamat.jpg"
+                  alt="Haliki Choua Mahamat, ministre des Télécommunications, de l'Économie numérique et de la Digitalisation"
+                  width="480"
+                  height="386"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption class="leadership-vision__photo-credit">
+                  Photo : couverture ARTAC (regulationartac.org)
+                </figcaption>
+              </figure>
+              <h3 class="leadership-vision__name">Haliki Choua Mahamat</h3>
+              <p class="leadership-vision__role">
+                Ministre des Télécommunications, de l'Économie numérique et de la Digitalisation
+              </p>
+              <p class="leadership-vision__tagline">Piloter la transformation numérique du Tchad</p>
+            </div>
+
+            <ul class="leadership-vision__pillars">
+              <li>
+                <article class="leadership-vision__card">
+                  <div class="leadership-vision__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="5" r="2.5" />
+                      <circle cx="6" cy="18" r="2.5" />
+                      <circle cx="18" cy="18" r="2.5" />
+                      <path d="M12 7.5v3l-5 6M12 10.5l5 6M6 18h12" />
+                    </svg>
+                  </div>
+                  <h4 class="leadership-vision__card-title">Valoriser les talents nationaux</h4>
+                  <p class="leadership-vision__card-text">
+                    Transformer des compétences méconnues en atouts nationaux visibles et concrets.
+                  </p>
+                </article>
+              </li>
+              <li>
+                <article class="leadership-vision__card">
+                  <div class="leadership-vision__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="10" />
+                      <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+                      <path d="M2 12h20" />
+                    </svg>
+                  </div>
+                  <h4 class="leadership-vision__card-title">Transformation numérique</h4>
+                  <p class="leadership-vision__card-text">
+                    Une administration connectée, efficace et transparente au service des citoyens et de
+                    l'État.
+                  </p>
+                </article>
+              </li>
+              <li>
+                <article class="leadership-vision__card">
+                  <div class="leadership-vision__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z" />
+                      <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z" />
+                      <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0" />
+                      <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" />
+                    </svg>
+                  </div>
+                  <h4 class="leadership-vision__card-title">Accélération économique</h4>
+                  <p class="leadership-vision__card-text">
+                    Des innovations et des compétences qui deviennent emplois, startups et croissance
+                    durable.
+                  </p>
+                </article>
+              </li>
+            </ul>
+          </div>
+
+          <blockquote class="leadership-vision__quote">
+            <p>
+              « L'avenir du Tchad, ce sont ses femmes et ses hommes. Notre mission : révéler chaque
+              talent, le nourrir et le faire grandir. »
+            </p>
+          </blockquote>
+
+          <div class="leadership-vision__actions">
+            <a class="leadership-vision__cta" href="#discover">Explorer les talents nationaux</a>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="arcep-authority"
+        class="authority-arcep"
+        aria-labelledby="arcep-title"
+        lang="fr"
+      >
+        <div class="container">
+          <header class="section-head section-head--center">
+            <p class="section-eyebrow">Organisme de régulation du secteur</p>
+            <h2 id="arcep-title" class="section-title">
+              Autorité de régulation des communications électroniques et des postes (Tchad)
+            </h2>
+            <p class="section-lead section-lead--narrow">
+              <strong>ARCEP</strong> — établissement public chargé de réguler les communications
+              électroniques et le service postal sur le territoire national ;
+              <strong>partenaire institutionnel</strong> de la plateforme nationale des talents dans le
+              cadre du développement de l'économie numérique et de la gouvernance du secteur.
+            </p>
+          </header>
+
+          <div class="authority-arcep__grid">
+            <div class="authority-arcep__card authority-arcep__card--intro glass-panel glass-panel--elevated">
+              <figure class="authority-arcep__emblem">
+                <img
+                  src="images/chad-coat-of-arms.png"
+                  alt="Armoiries de la République du Tchad"
+                  width="200"
+                  height="175"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption>Armoiries officielles — cadre souverain du secteur ministériel</figcaption>
+              </figure>
+              <p class="authority-arcep__sigle" lang="fr">ARCEP</p>
+              <p class="authority-arcep__legal" lang="fr">
+                Autorité de Régulation des Communications Électroniques et des Postes (Tchad)
+              </p>
+              <p class="authority-arcep__emblem-credit">
+                Armoiries : Wikimedia Commons, licence
+                <a
+                  href="https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Chad.svg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >CC BY 3.0</a>.
+              </p>
+              <p class="authority-arcep__summary">
+                Établissement administratif public doté de la personnalité morale et d'une autonomie
+                financière et de gestion, placé sous l'autorité de tutelle chargée des postes et des
+                technologies de l'information et de la communication — conformément aux missions
+                officiellement publiées par l'autorité.
+              </p>
+              <a
+                class="authority-arcep__link"
+                href="https://arcep.td/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Site officiel de l'ARCEP (nouvel onglet)"
+              >
+                Site officiel — arcep.td
+              </a>
+            </div>
+
+            <ul class="authority-arcep__missions" aria-label="Missions principales">
+              <li class="authority-arcep__mission glass-panel">
+                <span class="authority-arcep__mission-icon" aria-hidden="true">1</span>
+                <div>
+                  <h3 class="authority-arcep__mission-title">Régulation du secteur</h3>
+                  <p>
+                    Encadrement et contrôle des activités des opérateurs des communications
+                    électroniques et du service postal, et protection des usagers.
+                  </p>
+                </div>
+              </li>
+              <li class="authority-arcep__mission glass-panel">
+                <span class="authority-arcep__mission-icon" aria-hidden="true">2</span>
+                <div>
+                  <h3 class="authority-arcep__mission-title">Ressources techniques</h3>
+                  <p>
+                    Gestion du spectre radioélectrique, plan de numérotation national, homologation
+                    des équipements et des infrastructures.
+                  </p>
+                </div>
+              </li>
+              <li class="authority-arcep__mission glass-panel">
+                <span class="authority-arcep__mission-icon" aria-hidden="true">3</span>
+                <div>
+                  <h3 class="authority-arcep__mission-title">Gouvernance et équilibre</h3>
+                  <p>
+                    Règlement des litiges entre opérateurs et usagers, avis sur la législation
+                    applicable, et soutien aux politiques d'accès universel aux services.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <address class="authority-arcep__contact glass-panel">
+            <strong class="authority-arcep__contact-label">Contact officiel</strong>
+            <p>
+              Pour toute coordination institutionnelle, veuillez utiliser les canaux publiés sur le site
+              de l'autorité : N'Djamena, avenue du Général Daoud Soumaïne, B.P. 5808 — tél.
+              <a href="tel:+23522521516">+235 22 52 15 16</a> /
+              <a href="tel:+23522521517">+235 22 52 15 17</a> — courriel :
+              <a href="mailto:info@arcep.td">info@arcep.td</a>
+            </p>
+          </address>
+
+          <p class="authority-arcep__disclaimer">
+            Le texte ci-dessus s'appuie sur la présentation publique de l'autorité et de ses missions ;
+            les engagements contractuels et juridiques définitifs seront fixés entre les parties au
+            lancement.
+          </p>
+        </div>
+      </section>
+
+      <!-- Narratif + modules -->
+      <section id="discover" class="story" aria-labelledby="story-title">
+        <div class="container">
+          <header class="section-head">
+            <p class="section-eyebrow">De l'idée à l'impact national</p>
+            <h2 id="story-title" class="section-title">Une carte unique des talents… un moteur d'opportunités</h2>
+            <p class="section-lead">
+              Vision stratégique : faire du Tchad le pays d'une
+              <strong>cartographie numérique exhaustive</strong> de ses compétences, et en faire le
+              moteur de l'emploi, de l'innovation et de l'investissement.
+            </p>
+          </header>
+          <ol class="story__steps">
+            <li class="story-step story-step--problem">
+              <span class="story-step__label">Réalité</span>
+              <h3 class="story-step__title">Des potentiels invisibles</h3>
+              <p class="story-step__text">
+                Des talents répartis sur le territoire sans certification unifiée ni passerelle
+                officielle vers le marché du travail et les opportunités.
+              </p>
+            </li>
+            <li class="story-step story-step--bridge">
+              <span class="story-step__label">Réponse</span>
+              <h3 class="story-step__title">Une plateforme nationale unifiée</h3>
+              <p class="story-step__text">
+                Certification des compétences et des diplômes, évaluation officielle, puis connexion du
+                dispositif au portail des institutions et aux projets.
+              </p>
+            </li>
+            <li class="story-step story-step--outcome">
+              <span class="story-step__label">Résultat</span>
+              <h3 class="story-step__title">Opportunités, innovation et investissement</h3>
+              <p class="story-step__text">
+                Emplois publics et privés, mise en relation intelligente, soutien aux idées
+                opérationnalisables et indicateurs nationaux pour la décision.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="modules" class="modules" aria-labelledby="modules-title">
+        <div class="container">
+          <header class="section-head section-head--center">
+            <p class="section-eyebrow">Modules de la plateforme</p>
+            <h2 id="modules-title" class="section-title">Six piliers, un seul système</h2>
+            <p class="section-lead section-lead--narrow">
+              Emploi, évaluation, certification et soutien aux projets — sous supervision publique, pour
+              piloter l'ensemble du capital humain.
+            </p>
+          </header>
+          <div class="modules__grid">
+            <article id="module-profiles" class="module-card module-card--blue">
+              <span class="module-card__index" aria-hidden="true">1</span>
+              <h3 class="module-card__title">Profils talents</h3>
+              <p class="module-card__en">Talent Profiles</p>
+              <ul class="module-card__list">
+                <li>Profils professionnels structurés</li>
+                <li>Certification des diplômes et parcours</li>
+                <li>Évaluation officielle par la plateforme</li>
+              </ul>
+              <p class="module-card__hint">
+                <a href="#talent-preview">Aperçu du profil public</a>
+              </p>
+            </article>
+            <article id="module-ranking" class="module-card module-card--yellow">
+              <span class="module-card__index" aria-hidden="true">2</span>
+              <h3 class="module-card__title">Classement national</h3>
+              <p class="module-card__en">National Ranking</p>
+              <ul class="module-card__list">
+                <li>Meilleurs talents par domaine</li>
+                <li>Système de points intelligent</li>
+                <li>Mise en avant des « top talents » au niveau national</li>
+              </ul>
+              <p class="module-card__hint">
+                <a href="#ranking-preview">Aperçu du classement</a>
+              </p>
+            </article>
+            <article id="module-jobs" class="module-card module-card--red">
+              <span class="module-card__index" aria-hidden="true">3</span>
+              <h3 class="module-card__title">Emplois &amp; opportunités</h3>
+              <p class="module-card__en">Jobs &amp; Opportunities</p>
+              <ul class="module-card__list">
+                <li>Postes dans la fonction publique et le secteur privé</li>
+                <li>Offres certifiées, centralisées</li>
+                <li>Mise en relation automatique avec les talents</li>
+              </ul>
+            </article>
+            <article id="module-innovation" class="module-card module-card--blue">
+              <span class="module-card__index" aria-hidden="true">4</span>
+              <h3 class="module-card__title">Projets &amp; innovation</h3>
+              <p class="module-card__en">Innovation Hub</p>
+              <ul class="module-card__list">
+                <li>Soumission d'idées de projets</li>
+                <li>Évaluation par l'autorité de tutelle et accompagnement des lauréats</li>
+                <li>Liens entre porteurs d'idées et investisseurs</li>
+              </ul>
+              <p class="module-card__hint">
+                <a href="#projects-preview">Aperçu du hub projets</a>
+              </p>
+            </article>
+            <article id="module-institutions" class="module-card module-card--yellow">
+              <span class="module-card__index" aria-hidden="true">5</span>
+              <h3 class="module-card__title">Portail institutions</h3>
+              <p class="module-card__en">Institutions Portal</p>
+              <ul class="module-card__list">
+                <li>Accès direct aux meilleurs profils</li>
+                <li>Outils de recherche avancée</li>
+                <li>Recrutement plus rapide et plus fiable</li>
+              </ul>
+              <p class="module-card__hint">
+                <a href="#institutions-portal">Espace institutions</a>
+              </p>
+            </article>
+            <article id="module-dashboard" class="module-card module-card--red">
+              <span class="module-card__index" aria-hidden="true">6</span>
+              <h3 class="module-card__title">Tableau de bord national</h3>
+              <p class="module-card__en">National Dashboard</p>
+              <ul class="module-card__list">
+                <li>Statistiques sur le chômage et tendances</li>
+                <li>Répartition des compétences</li>
+                <li>Analyse du marché du travail pour éclairer la décision</li>
+              </ul>
+              <p class="module-card__hint">
+                <a href="#dashboard-preview">Aperçu du tableau de bord</a>
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Aperçu profil talent -->
+      <section id="talent-preview" class="talent-preview" aria-labelledby="talent-preview-title" lang="fr">
+        <div class="container">
+          <header class="section-head section-head--center">
+            <p class="section-eyebrow">Présentation individuelle</p>
+            <h2 id="talent-preview-title" class="section-title">Profil public du talent</h2>
+            <p class="section-lead section-lead--narrow">
+              Le profil devient une <strong>signature professionnelle reconnue officiellement</strong> —
+              photo, biographie, compétences, expériences, projets et badge de certification délivré par
+              la plateforme.
+            </p>
+          </header>
+
+          <div class="talent-preview__shell">
+            <article class="profile-card" aria-label="Exemple de profil talent (démonstration)">
+              <header class="profile-card__top">
+                <div class="profile-card__avatar" aria-hidden="true">
+                  <span class="profile-card__initials">MH</span>
+                </div>
+                <div class="profile-card__identity">
+                  <div class="profile-card__name-row">
+                    <h3 class="profile-card__name">Mohamed Hussein Idriss</h3>
+                    <span class="profile-card__badge" title="Compte certifié par la plateforme">Certifié</span>
+                  </div>
+                  <p class="profile-card__role">Ingénieur logiciel · Cybersécurité</p>
+                  <p class="profile-card__score">
+                    <span class="profile-card__score-label">Score plateforme</span>
+                    <span class="profile-card__score-value" aria-label="Note 4,5 sur 5">4,5 / 5</span>
+                  </p>
+                </div>
+              </header>
+
+              <p class="profile-card__bio">
+                Expérience dans la conception de systèmes web et de services cloud, avec un intérêt pour
+                l'ancrage local des solutions numériques et leur adéquation aux besoins des administrations
+                et des entreprises.
+              </p>
+
+              <section class="profile-card__block" aria-labelledby="skills-heading">
+                <h4 id="skills-heading" class="profile-card__block-title">Compétences</h4>
+                <ul class="profile-card__tags">
+                  <li><span class="tag">TypeScript</span></li>
+                  <li><span class="tag">Node.js</span></li>
+                  <li><span class="tag">Cybersécurité</span></li>
+                  <li><span class="tag">Product management</span></li>
+                </ul>
+              </section>
+
+              <section class="profile-card__block" aria-labelledby="exp-heading">
+                <h4 id="exp-heading" class="profile-card__block-title">Expériences certifiées</h4>
+                <ul class="profile-card__timeline">
+                  <li>
+                    <span class="profile-card__timeline-org">Organisme national — technologies</span>
+                    <span class="profile-card__timeline-meta">2022 — aujourd'hui · ingénieur senior</span>
+                  </li>
+                  <li>
+                    <span class="profile-card__timeline-org">Projet numérique partenarial</span>
+                    <span class="profile-card__timeline-meta">2020 — 2022 · développeur</span>
+                  </li>
+                </ul>
+              </section>
+
+              <section class="profile-card__block" aria-labelledby="projects-heading">
+                <h4 id="projects-heading" class="profile-card__block-title">Projets</h4>
+                <ul class="profile-card__projects">
+                  <li>
+                    <span class="profile-card__project-name">Portail de services internes</span>
+                    <span class="profile-card__project-pill">Prêt à scaler</span>
+                  </li>
+                  <li>
+                    <span class="profile-card__project-name">Plateforme de suivi d'indicateurs</span>
+                    <span class="profile-card__project-pill">Prototype</span>
+                  </li>
+                </ul>
+              </section>
+
+              <footer class="profile-card__footer">
+                <p class="profile-card__footnote">
+                  Les données affichées sont un <strong>jeu de démonstration</strong> à des fins de maquette
+                  uniquement.
+                </p>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Aperçu classement national — Top Talents -->
+      <section
+        id="ranking-preview"
+        class="ranking-preview"
+        aria-labelledby="ranking-title"
+        data-ranking-tabs
+        lang="fr"
+      >
+        <div class="container">
+          <header class="section-head section-head--center">
+            <p class="section-eyebrow">Classement des talents</p>
+            <h2 id="ranking-title" class="section-title">Meilleurs talents au Tchad — par domaine</h2>
+            <p class="section-lead section-lead--narrow">
+              Un système de <strong>points intelligent</strong> combine certification, performance et
+              opportunités pour mettre en avant les <strong>Top Talents</strong> à l'échelle nationale —
+              les données ci-dessous sont <strong>strictement illustratives</strong>.
+            </p>
+          </header>
+
+          <div class="ranking-preview__shell">
+            <div class="tabs" role="tablist" aria-label="Choisir un domaine">
+              <button
+                type="button"
+                class="tabs__tab"
+                role="tab"
+                id="tab-tech"
+                aria-selected="true"
+                aria-controls="panel-tech"
+                tabindex="0"
+              >
+                Tech et numérique
+              </button>
+              <button
+                type="button"
+                class="tabs__tab"
+                role="tab"
+                id="tab-health"
+                aria-selected="false"
+                aria-controls="panel-health"
+                tabindex="-1"
+              >
+                Santé
+              </button>
+              <button
+                type="button"
+                class="tabs__tab"
+                role="tab"
+                id="tab-eng"
+                aria-selected="false"
+                aria-controls="panel-eng"
+                tabindex="-1"
+              >
+                Ingénierie
+              </button>
+              <button
+                type="button"
+                class="tabs__tab"
+                role="tab"
+                id="tab-biz"
+                aria-selected="false"
+                aria-controls="panel-biz"
+                tabindex="-1"
+              >
+                Management et affaires
+              </button>
+            </div>
+
+            <div
+              class="tabs__panel"
+              role="tabpanel"
+              id="panel-tech"
+              aria-labelledby="tab-tech"
+            >
+              <ol class="leaderboard">
+                <li class="leaderboard__row leaderboard__row--rank1">
+                  <span class="leaderboard__rank" aria-label="Première place">1</span>
+                  <div class="leaderboard__body">
+                    <span class="leaderboard__name">Mohamed Hussein Idriss</span>
+                    <span class="leaderboard__meta">Ingénierie logicielle · certifié</span>
+                  </div>
+                  <span class="leaderboard__points"><span class="leaderboard__points-num">912</span> pts</span>
+                </li>
+                <li class="leaderboard__row leaderboard__row--rank2">
+                  <span class="leaderboard__rank" aria-label="Deuxième place">2</span>
+                  <div class="leaderboard__body">
+                    <span class="leaderboard__name">Fatima Abdallah</span>
+                    <span class="leaderboard__meta">Analyse de données · certifications</span>
+                  </div>
+                  <span class="leaderboard__points"><span class="leaderboard__points-num">889</span> pts</span>
+                </li>
+                <li class="leaderboard__row leaderboard__row--rank3">
+                  <span class="leaderboard__rank" aria-label="Troisième place">3</span>
+                  <div class="leaderboard__body">
+                    <span class="leaderboard__name">Youssef Mahmoud</span>
+                    <span class="leaderboard__meta">Infrastructure cloud</span>
+                  </div>
+                  <span class="leaderboard__points"><span class="leaderboard__points-num">871</span> pts</span>
+                </li>
+                <li class="leaderboard__row">
+                  <span class="leaderboard__rank">4</span>
+                  <div class="leaderboard__body">
+                    <span class="leaderboard__name">Amina Souleyman</span>
+                    <span class="leaderboard__meta">Cybersécurité</span>
+                  </div>
+                  <span class="leaderboard__points"><span class="leaderboard__points-num">854</span> pts</span>
+                </li>
+                <li class="leaderboard__row">
+                  <span class="leaderboard__rank">5</span>
+                  <div class="leaderboard__body">
+                    <span class="leaderboard__name">Hassan Omar</span>
+                    <span class="leaderboard__meta">Développement web full-stack</span>
+                  </div>
+                  <span class="leaderboard__points"><span class="leaderboard__points-num">840</span> pts</span>
+                </li>
+              </ol>
+            </div>
+
+            <div
+              class="tabs__panel"
+              role="tabpanel"
+              id="panel-health"
+              aria-labelledby="tab-health"
+              hidden
+            >
+              <ol class="leaderboard">
+                <li class="leaderboard__row leaderboard__row--rank1">
+                  <span class="leaderboard__rank">1</span>
+                  <div class="leaderboard__body">
+                    <span class="leaderboard__name">Nourredine Mostapha</span>
+                    <span class="leaderboard__meta">Médecine générale · santé communautaire</span>
+                  </div>
+                  <span class="leaderboard__points"><span class="leaderboard__points-num">905</span> pts</span>
+                </li>
+                <li class="leaderboard__row leaderboard__row--rank2">
+                  <span class="leaderboard__rank">2</span>
+                  <div class="leaderboard__body">
+                    <span class="leaderboard__name">Mariam Ibrahim</span>
+                    <span class="leaderboard__meta">Soins infirmiers · hôpitaux</span>
+                  </div>
+                  <span class="leaderboard__points"><span class="leaderboard__points-num">891</span> pts</span>
+                </li>
+                <li class="leaderboard__row leaderboard__row--rank3">
+                  <span class="leaderboard__rank">3</span>
+                  <div class="leaderboard__body">
+                    <span class="leaderboard__name">Abderrahman Yahya</span>
+                    <span class="leaderboard__meta">Santé publique</span>
+                  </div>
+                  <span class="leaderboard__points"><span class="leaderboard__points-num">876</span> pts</span>
+                </li>
+                <li class="leaderboard__row">
+                  <span class="leaderboard__rank">4</span>
+                  <div class="leaderboard__body">
+                    <span class="leaderboard__name">Zeinab Mohamed</span>
+                    <span class="leaderboard__meta">Laboratoire</span>
+                  </div>
+                  <span class="leaderboard__points"><span class="leaderboard__points-num">862</span> pts</span>
+                </li>
+              </ol>
+            </div>
+
+            <div
+              class="tabs__panel"
+              role="tabpanel"
+              id="panel-eng"
+              aria-labelledby="tab-eng"
+              hidden
+            >
+              <ol class="leaderboard">
+                <li class="leaderboard__row leaderboard__row--rank1">
+                  <span class="leaderboard__rank">1</span>
+                  <div class="leaderboard__body">
+                    <span class="leaderboard__name">Khalil Adam</span>
+                    <span class="leaderboard__meta">Génie civil · infrastructures</span>
+                  </div>
+                  <span class="leaderboard__points"><span class="leaderboard__points-num">898</span> pts</span>
+                </li>
+                <li class="leaderboard__row leaderboard__row--rank2">
+                  <span class="leaderboard__rank">2</span>
+                  <div class="leaderboard__body">
+                    <span class="leaderboard__name">Sarah Mahjoub</span>
+                    <span class="leaderboard__meta">Génie électrique</span>
+                  </div>
+                  <span class="leaderboard__points"><span class="leaderboard__points-num">884</span> pts</span>
+                </li>
+                <li class="leaderboard__row leaderboard__row--rank3">
+                  <span class="leaderboard__rank">3</span>
+                  <div class="leaderboard__body">
+                    <span class="leaderboard__name">Idriss Habib</span>
+                    <span class="leaderboard__meta">Génie mécanique</span>
+                  </div>
+                  <span class="leaderboard__points"><span class="leaderboard__points-num">869</span> pts</span>
+                </li>
+              </ol>
+            </div>
+
+            <div
+              class="tabs__panel"
+              role="tabpanel"
+              id="panel-biz"
+              aria-labelledby="tab-biz"
+              hidden
+            >
+              <ol class="leaderboard">
+                <li class="leaderboard__row leaderboard__row--rank1">
+                  <span class="leaderboard__rank">1</span>
+                  <div class="leaderboard__body">
+                    <span class="leaderboard__name">Ahmed El-Tidjani</span>
+                    <span class="leaderboard__meta">Gestion de projet · PMP</span>
+                  </div>
+                  <span class="leaderboard__points"><span class="leaderboard__points-num">901</span> pts</span>
+                </li>
+                <li class="leaderboard__row leaderboard__row--rank2">
+                  <span class="leaderboard__rank">2</span>
+                  <div class="leaderboard__body">
+                    <span class="leaderboard__name">Houda Othman</span>
+                    <span class="leaderboard__meta">Finance et analyse</span>
+                  </div>
+                  <span class="leaderboard__points"><span class="leaderboard__points-num">887</span> pts</span>
+                </li>
+                <li class="leaderboard__row leaderboard__row--rank3">
+                  <span class="leaderboard__rank">3</span>
+                  <div class="leaderboard__body">
+                    <span class="leaderboard__name">Moaz Fadl</span>
+                    <span class="leaderboard__meta">Marketing digital</span>
+                  </div>
+                  <span class="leaderboard__points"><span class="leaderboard__points-num">873</span> pts</span>
+                </li>
+                <li class="leaderboard__row">
+                  <span class="leaderboard__rank">4</span>
+                  <div class="leaderboard__body">
+                    <span class="leaderboard__name">Layla Moussa</span>
+                    <span class="leaderboard__meta">Ressources humaines</span>
+                  </div>
+                  <span class="leaderboard__points"><span class="leaderboard__points-num">858</span> pts</span>
+                </li>
+              </ol>
+            </div>
+          </div>
+
+          <p class="ranking-preview__disclaimer">
+            Le classement et les points ci-dessus sont <strong>uniquement visuels</strong> ; le classement
+            réel dépendra des règles de la plateforme et des données certifiées au moment du lancement.
+          </p>
+        </div>
+      </section>
+
+      <!-- Projets — Innovation Hub -->
+      <section id="projects-preview" class="projects-preview" aria-labelledby="projects-title" lang="fr">
+        <div class="container">
+          <header class="section-head section-head--center">
+            <p class="section-eyebrow">Espace projets</p>
+            <h2 id="projects-title" class="section-title">Innovation Hub — de l'idée à l'exécution</h2>
+            <p class="section-lead section-lead--narrow">
+              Collecte des idées, évaluation par l'autorité de tutelle, accompagnement des projets
+              retenus et mise en relation des porteurs avec les investisseurs — ce qui suit est un
+              <strong>mock-up de démonstration</strong>.
+            </p>
+          </header>
+
+          <div class="projects-preview__block">
+            <h3 class="projects-preview__subtitle">Meilleurs projets nationaux</h3>
+            <div class="project-grid">
+              <article class="project-card">
+                <h4 class="project-card__title">Portail municipal de services unifié</h4>
+                <p class="project-card__desc">
+                  Centralisation des demandes citoyennes, suivi du traitement et tableau de bord pour les
+                  collectivités locales.
+                </p>
+                <p class="project-card__owner"><span>Porteur :</span> équipe « Villes plus intelligentes »</p>
+                <div class="project-card__pills">
+                  <span class="pill pill--phase pill--ready">Prêt à scaler</span>
+                  <span class="pill pill--support pill--supported">Soutenu</span>
+                </div>
+              </article>
+              <article class="project-card">
+                <h4 class="project-card__title">Application suivi des prix et des marchés</h4>
+                <p class="project-card__desc">
+                  Données de base sur les denrées, alertes pour les ménages et les commerçants en zone
+                  urbaine.
+                </p>
+                <p class="project-card__owner"><span>Porteur :</span> Amina Coulibaly</p>
+                <div class="project-card__pills">
+                  <span class="pill pill--phase pill--prototype">Prototype</span>
+                  <span class="pill pill--support pill--review">À l'étude</span>
+                </div>
+              </article>
+              <article class="project-card">
+                <h4 class="project-card__title">Réseau d'alerte précoce locale</h4>
+                <p class="project-card__desc">
+                  Canaux de messages à faible coût pour avertir les communautés des risques climatiques
+                  anticipés.
+                </p>
+                <p class="project-card__owner"><span>Porteur :</span> coopérative jeunes N'Djaména</p>
+                <div class="project-card__pills">
+                  <span class="pill pill--phase pill--idea">Idée</span>
+                  <span class="pill pill--support pill--supported">Soutenu</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="projects-preview__block projects-preview__block--invest">
+            <h3 class="projects-preview__subtitle">Projets en cours d'investissement</h3>
+            <p class="projects-preview__intro">
+              Projets sélectionnés pour mise en relation avec des investisseurs après examen — état affiché
+              à titre <strong>illustratif</strong>.
+            </p>
+            <div class="project-grid">
+              <article class="project-card project-card--accent">
+                <h4 class="project-card__title">Unité de dessalement compacte solaire</h4>
+                <p class="project-card__desc">
+                  Accès à l'eau pour les communautés isolées, maintenance locale et formation de jeunes
+                  techniciens.
+                </p>
+                <p class="project-card__owner"><span>Porteur :</span> fondation solidarité environnementale</p>
+                <div class="project-card__pills">
+                  <span class="pill pill--phase pill--prototype">Prototype</span>
+                  <span class="pill pill--support pill--review">À l'étude</span>
+                </div>
+              </article>
+              <article class="project-card project-card--accent">
+                <h4 class="project-card__title">Centre d'apprentissage numérique mobile</h4>
+                <p class="project-card__desc">
+                  Bus équipé pour ateliers code et langues, destiné aux élèves hors des grands pôles
+                  urbains.
+                </p>
+                <p class="project-card__owner"><span>Porteur :</span> association de parents & université partenaire</p>
+                <div class="project-card__pills">
+                  <span class="pill pill--phase pill--idea">Idée</span>
+                  <span class="pill pill--support pill--review">À l'étude</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <p class="projects-preview__disclaimer">
+            Les noms de projets et d'équipes sont <strong>fictifs</strong>. Les phases et le statut de
+            soutien reflètent le rendu prévu de l'interface après validation du contenu officiel.
+          </p>
+        </div>
+      </section>
+
+      <!-- Tableau de bord national — aperçu -->
+      <section id="dashboard-preview" class="dashboard-preview" aria-labelledby="dashboard-title" lang="fr">
+        <div class="container">
+          <header class="section-head section-head--center">
+            <p class="section-eyebrow">Tableau de bord national</p>
+            <h2 id="dashboard-title" class="section-title">Indicateurs nationaux pour éclairer la décision</h2>
+            <p class="section-lead section-lead--narrow">
+              Chômage, répartition des compétences et tendances du marché du travail — les chiffres
+              ci-dessous sont <strong>fictifs et servent uniquement à la maquette</strong>, sans valeur
+              officielle.
+            </p>
+          </header>
+
+          <div class="dashboard-preview__kpis" role="list">
+            <article class="dash-stat dash-stat--blue" role="listitem">
+              <h3 class="dash-stat__label">Taux de chômage (maquette)</h3>
+              <p class="dash-stat__value" aria-label="Un virgule un pour cent">1,1 %</p>
+              <p class="dash-stat__hint">Tendance trimestrielle ↓</p>
+            </article>
+            <article class="dash-stat dash-stat--yellow" role="listitem">
+              <h3 class="dash-stat__label">Talents certifiés</h3>
+              <p class="dash-stat__value">12,4 k</p>
+              <p class="dash-stat__hint">+8 % vs mois précédent</p>
+            </article>
+            <article class="dash-stat dash-stat--red" role="listitem">
+              <h3 class="dash-stat__label">Offres d'emploi ouvertes</h3>
+              <p class="dash-stat__value">3,2 k</p>
+              <p class="dash-stat__hint">Secteur public et privé</p>
+            </article>
+            <article class="dash-stat dash-stat--neutral" role="listitem">
+              <h3 class="dash-stat__label">Projets à l'étude</h3>
+              <p class="dash-stat__value">186</p>
+              <p class="dash-stat__hint">Dans l'Innovation Hub</p>
+            </article>
+          </div>
+
+          <div class="dashboard-preview__charts">
+            <div class="dash-panel">
+              <h3 class="dash-panel__title">Répartition des compétences enregistrées (maquette)</h3>
+              <ul class="dash-bars" aria-label="Répartition relative par domaine">
+                <li class="dash-bars__row">
+                  <span class="dash-bars__name">Tech et numérique</span>
+                  <span class="dash-bars__track"
+                    ><span class="dash-bars__fill dash-bars__fill--blue" style="width: 34%"></span
+                  ></span>
+                  <span class="dash-bars__pct">34 %</span>
+                </li>
+                <li class="dash-bars__row">
+                  <span class="dash-bars__name">Ingénierie et BTP</span>
+                  <span class="dash-bars__track"
+                    ><span class="dash-bars__fill dash-bars__fill--red" style="width: 22%"></span
+                  ></span>
+                  <span class="dash-bars__pct">22 %</span>
+                </li>
+                <li class="dash-bars__row">
+                  <span class="dash-bars__name">Santé et social</span>
+                  <span class="dash-bars__track"
+                    ><span class="dash-bars__fill dash-bars__fill--yellow" style="width: 18%"></span
+                  ></span>
+                  <span class="dash-bars__pct">18 %</span>
+                </li>
+                <li class="dash-bars__row">
+                  <span class="dash-bars__name">Éducation et formation</span>
+                  <span class="dash-bars__track"
+                    ><span class="dash-bars__fill dash-bars__fill--blue" style="width: 15%"></span
+                  ></span>
+                  <span class="dash-bars__pct">15 %</span>
+                </li>
+                <li class="dash-bars__row">
+                  <span class="dash-bars__name">Management et affaires</span>
+                  <span class="dash-bars__track"
+                    ><span class="dash-bars__fill dash-bars__fill--muted" style="width: 11%"></span
+                  ></span>
+                  <span class="dash-bars__pct">11 %</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="dash-panel">
+              <h3 class="dash-panel__title">Tendance du chômage — mois (maquette)</h3>
+              <div class="dash-trend" role="img" aria-label="Barres représentant des pourcentages fictifs sur trois mois">
+                <div class="dash-trend__item">
+                  <div class="dash-trend__bar-wrap">
+                    <span class="dash-trend__bar" style="height: 72%"></span>
+                  </div>
+                  <span class="dash-trend__month">Mois 1</span>
+                </div>
+                <div class="dash-trend__item">
+                  <div class="dash-trend__bar-wrap">
+                    <span class="dash-trend__bar" style="height: 65%"></span>
+                  </div>
+                  <span class="dash-trend__month">Mois 2</span>
+                </div>
+                <div class="dash-trend__item">
+                  <div class="dash-trend__bar-wrap">
+                    <span class="dash-trend__bar dash-trend__bar--current" style="height: 58%"></span>
+                  </div>
+                  <span class="dash-trend__month">Mois 3</span>
+                </div>
+              </div>
+              <p class="dash-panel__caption">
+                La hauteur des barres illustre ici le « volume d'indicateur affiché », et non une mesure
+                officielle.
+              </p>
+            </div>
+          </div>
+
+          <aside class="dash-insight" aria-label="Résumé marché du travail (démonstration)">
+            <h3 class="dash-insight__title">Marché du travail (aperçu)</h3>
+            <p class="dash-insight__text">
+              Le tableau de bord peut mettre en évidence les écarts de compétences par zone et les relier
+              aux offres de formation et d'emploi, pour éclairer les décisions des ministères, des
+              entreprises et des partenaires — ce texte est indicatif et ne constitue pas un rapport réel.
+            </p>
+          </aside>
+
+          <p class="dashboard-preview__disclaimer">
+            Tous les chiffres et graphiques ci-dessus sont <strong>fictifs</strong>. La source officielle
+            des statistiques sera définie lors de l'homologation de la plateforme et de son raccordement aux
+            organismes compétents.
+          </p>
+        </div>
+      </section>
+
+      <!-- Parcours utilisateur + portail institutions -->
+      <section id="user-journey" class="user-journey" aria-labelledby="journey-title" lang="fr">
+        <div class="container">
+          <header class="section-head section-head--center">
+            <p class="section-eyebrow">Parcours utilisateur</p>
+            <h2 id="journey-title" class="section-title">De l'inscription à l'opportunité</h2>
+            <p class="section-lead section-lead--narrow">
+              Un parcours clair pour les talents : création de profil, certification et évaluation, puis
+              accès à l'emploi et au soutien aux projets dans le cadre officiel de la plateforme.
+            </p>
+          </header>
+          <ol class="journey__track">
+            <li class="journey__step journey__step--blue">
+              <span class="journey__step-num" aria-hidden="true">1</span>
+              <h3 class="journey__step-title">Inscription du talent</h3>
+              <p class="journey__step-text">
+                Création du profil, saisie des diplômes et de l'expérience, puis démarrage du parcours de
+                certification selon les règles de la plateforme.
+              </p>
+            </li>
+            <li class="journey__step journey__step--yellow">
+              <span class="journey__step-num" aria-hidden="true">2</span>
+              <h3 class="journey__step-title">Certification et évaluation officielles</h3>
+              <p class="journey__step-text">
+                Vérification des pièces, notation par la plateforme et affichage du badge « Certifié » lorsque
+                les critères sont remplis.
+              </p>
+            </li>
+            <li class="journey__step journey__step--red">
+              <span class="journey__step-num" aria-hidden="true">3</span>
+              <h3 class="journey__step-title">Emploi et projets</h3>
+              <p class="journey__step-text">
+                Mise en relation pour l'emploi public et privé, soumission d'idées de projets et lien avec les
+                investisseurs une fois le parcours achevé.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="institutions-portal" class="institutions-portal" aria-labelledby="inst-portal-title" lang="fr">
+        <div class="container">
+          <div class="institutions-portal__layout">
+            <div class="institutions-portal__main">
+              <header class="section-head">
+                <p class="section-eyebrow">Institutions et partenaires</p>
+                <h2 id="inst-portal-title" class="section-title">Portail institutions</h2>
+                <p class="section-lead">
+                  Accès structuré aux talents certifiés, avec recherche et filtres, pour accélérer le
+                  recrutement tout en réduisant les risques pour l'organisation.
+                </p>
+              </header>
+              <ul class="institutions-portal__bullets">
+                <li>Recherche avancée par domaine, zone, niveau et statut de certification.</li>
+                <li>Listes restreintes « présélectionnées » selon les critères du poste et de la plateforme.</li>
+                <li>Suivi des dossiers et traçabilité des échanges dans un cadre de gouvernance.</li>
+              </ul>
+              <div class="institutions-portal__cta">
+                <a class="btn btn--primary" href="mailto:contact@talent.td">Demander une présentation</a>
+                <a class="btn btn--ghost" href="#user-journey">Parcours talent sur la plateforme</a>
+              </div>
+              <p class="institutions-portal__note">
+                L'adresse e-mail ci-dessus est un <strong>élément de démonstration</strong> — elle sera
+                remplacée par une adresse officielle au lancement.
+              </p>
+            </div>
+            <aside class="institutions-portal__aside" aria-label="Avantages pour les institutions">
+              <div class="institutions-portal__card">
+                <h3 class="institutions-portal__card-title">Accès plus rapide</h3>
+                <p class="institutions-portal__card-text">
+                  Réduction des délais de recrutement grâce à des candidats certifiés et déjà évalués.
+                </p>
+              </div>
+              <div class="institutions-portal__card">
+                <h3 class="institutions-portal__card-title">Décision fondée sur les données</h3>
+                <p class="institutions-portal__card-text">
+                  Ancrer le choix des talents dans les indicateurs de la plateforme, et pas seulement dans le
+                  CV.
+                </p>
+              </div>
+              <div class="institutions-portal__card institutions-portal__card--flag">
+                <p class="institutions-portal__card-text institutions-portal__card-text--emph">
+                  Plateforme nationale sous supervision gouvernementale — crédibilité institutionnelle et
+                  confiance citoyenne.
+                </p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Déploiement + valeur nationale -->
+      <section id="rollout" class="rollout" aria-labelledby="rollout-title" lang="fr">
+        <div class="container">
+          <header class="section-head section-head--center">
+            <p class="section-eyebrow">Plan de déploiement</p>
+            <h2 id="rollout-title" class="section-title">Comment la plateforme se déploie au Tchad</h2>
+            <p class="section-lead section-lead--narrow">
+              Combinaison médias, universités, réseaux sociaux et lien avec l'emploi public — cadre indicatif
+              pour la présentation.
+            </p>
+          </header>
+          <div class="rollout__grid">
+            <article class="rollout__card rollout__card--blue">
+              <h3 class="rollout__card-title">Campagnes médias</h3>
+              <p class="rollout__card-text">
+                Messages du type : « Enregistrez votre compétence et rejoignez le top 100 au Tchad » pour
+                sensibiliser et créer un élan national.
+              </p>
+            </article>
+            <article class="rollout__card rollout__card--yellow">
+              <h3 class="rollout__card-title">Universités et formation</h3>
+              <p class="rollout__card-text">
+                Inscription directe des étudiants et diplômés sur la plateforme comme canal officiel des
+                talents émergents.
+              </p>
+            </article>
+            <article class="rollout__card rollout__card--red">
+              <h3 class="rollout__card-title">Réseaux sociaux</h3>
+              <p class="rollout__card-text">
+                Mise en avant hebdomadaire des meilleurs talents pour stimuler la participation et la confiance
+                dans les certifications numériques.
+              </p>
+            </article>
+            <article class="rollout__card rollout__card--neutral">
+              <h3 class="rollout__card-title">Soutien public</h3>
+              <p class="rollout__card-text">
+                Raccordement de la plateforme aux concours et emplois publics, flux d'opportunités
+                gouvernementales et partenariats institutionnels.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="national-value" class="national-value" aria-labelledby="national-value-title" lang="fr">
+        <div class="container">
+          <div class="national-value__layout">
+            <div class="national-value__main">
+              <header class="section-head">
+                <p class="section-eyebrow">Valeur nationale</p>
+                <h2 id="national-value-title" class="section-title">Pourquoi ce projet compte pour le pays ?</h2>
+              </header>
+              <ul class="national-value__list">
+                <li>Réduire le chômage par un lien plus clair entre talents et opportunités.</li>
+                <li>Valoriser les compétences tchadiennes au niveau régional et international.</li>
+                <li>Attirer l'investissement grâce à des projets certifiés et traçables.</li>
+                <li>Soutenir l'innovation via l'Innovation Hub et les partenaires.</li>
+                <li>Améliorer l'image du pays avec un écosystème numérique transparent sous supervision publique.</li>
+              </ul>
+            </div>
+            <aside class="national-value__aside" aria-label="Dimension politique et médiatique">
+              <h3 class="national-value__aside-title">Pourquoi le projet a un fort impact politique ?</h3>
+              <ul class="national-value__aside-list">
+                <li>Des résultats mesurables et présentables à l'opinion publique.</li>
+                <li>Une réponse aux attentes des jeunes, la plus grande tranche démographique.</li>
+                <li>Des réalisations communicables régulièrement dans les médias.</li>
+              </ul>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="faq" aria-labelledby="faq-title" lang="fr">
+        <div class="container">
+          <header class="section-head section-head--center">
+            <p class="section-eyebrow">Transparence</p>
+            <h2 id="faq-title" class="section-title">Foire aux questions</h2>
+            <p class="section-lead section-lead--narrow">
+              Réponses à titre indicatif ; les politiques définitives seront publiées avec le lancement
+              officiel.
+            </p>
+          </header>
+          <div class="faq__list">
+            <details class="faq__item">
+              <summary class="faq__question">À qui appartiennent les données du talent sur la plateforme ?</summary>
+              <div class="faq__answer">
+                <p>
+                  La propriété des données personnelles reste celle de la personne, dans le cadre légal en
+                  vigueur ; la plateforme enregistre et affiche les informations conformément aux politiques de
+                  confidentialité et d'utilisation fixées par l'autorité de tutelle.
+                </p>
+              </div>
+            </details>
+            <details class="faq__item">
+              <summary class="faq__question">Comment les diplômes et l'expérience sont-ils certifiés officiellement ?</summary>
+              <div class="faq__answer">
+                <p>
+                  La demande suit les étapes de vérification prévues (pièces justificatives, organismes
+                  émetteurs, parfois contrôle conjoint avec les institutions) avant l'affichage du statut
+                  « Certifié » sur le profil.
+                </p>
+              </div>
+            </details>
+            <details class="faq__item">
+              <summary class="faq__question">La participation des particuliers est-elle gratuite ?</summary>
+              <div class="faq__answer">
+                <p>
+                  L'inscription des talents est pensée pour rester accessible ; d'éventuels frais ou services
+                  optionnels seront annoncés par décision officielle.
+                </p>
+              </div>
+            </details>
+            <details class="faq__item">
+              <summary class="faq__question">Comment la confidentialité des données est-elle protégée ?</summary>
+              <div class="faq__answer">
+                <p>
+                  Règles d'accès pour les institutions, journaux d'activité et conception limitant l'exposition
+                  des données sensibles sur le profil public — avec des mises à jour de sécurité conformes aux
+                  bonnes pratiques.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="site-footer" role="contentinfo" lang="fr">
+      <div class="site-footer__flag" aria-hidden="true"></div>
+      <div class="container site-footer__inner">
+        <div class="site-footer__brand">
+          <p class="site-footer__name-ar">Plateforme nationale des talents du Tchad</p>
+          <p class="site-footer__name-en">Chad Talent Cloud</p>
+        </div>
+        <nav class="site-footer__nav" aria-label="Liens du pied de page">
+          <a href="#vision">Vision</a>
+          <a href="#modules">Modules</a>
+          <a href="#institutions-portal">Institutions</a>
+          <a href="#rollout">Déploiement</a>
+          <a href="#faq">FAQ</a>
+          <a href="#user-journey">Rejoindre la plateforme</a>
+          <a href="ar.html" hreflang="ar" lang="ar" class="footer-lang">
+            <svg
+              class="footer-lang__icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="10" />
+              <path d="M2 12h20" />
+              <path
+                d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+              />
+            </svg>
+            العربية
+          </a>
+        </nav>
+        <p class="site-footer__legal">
+          <span class="site-footer__privacy"
+            >Confidentialité et conditions — document officiel en cours d'élaboration.</span
+          >
+        </p>
+        <p class="site-footer__copy">
+          © <span>2026</span> Plateforme nationale des talents du Tchad. Page de présentation du projet.
+        </p>
+      </div>
+    </footer>
+
+    <nav class="mobile-tabbar" id="mobile-tabbar" aria-label="Navigation rapide">
+      <div class="mobile-tabbar__panel">
+        <ul class="mobile-tabbar__list" role="list">
+          <li>
+            <a
+              class="mobile-tabbar__link"
+              href="#hero"
+              data-section="hero"
+            >
+              <span class="mobile-tabbar__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" />
+                </svg>
+              </span>
+              <span class="mobile-tabbar__label">Vision</span>
+            </a>
+          </li>
+          <li>
+            <a class="mobile-tabbar__link" href="#modules" data-section="modules">
+              <span class="mobile-tabbar__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="7" height="7" x="3" y="3" rx="1" />
+                  <rect width="7" height="7" x="14" y="3" rx="1" />
+                  <rect width="7" height="7" x="14" y="14" rx="1" />
+                  <rect width="7" height="7" x="3" y="14" rx="1" />
+                </svg>
+              </span>
+              <span class="mobile-tabbar__label">Modules</span>
+            </a>
+          </li>
+          <li>
+            <a class="mobile-tabbar__link" href="#talent-preview" data-section="talent-preview">
+              <span class="mobile-tabbar__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="8" r="4" />
+                  <path d="M4 20v-1a7 7 0 0 1 7-7 7 7 0 0 1 7 7v1" />
+                </svg>
+              </span>
+              <span class="mobile-tabbar__label">Talents</span>
+            </a>
+          </li>
+          <li>
+            <a class="mobile-tabbar__link" href="#arcep-authority" data-section="arcep-authority">
+              <span class="mobile-tabbar__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M10 18v-7" />
+                  <path d="M14 18v-7" />
+                  <path d="M18 18v-7" />
+                  <path d="M6 18v-7" />
+                  <path d="M3 22h18" />
+                  <path d="m6 11 6-4 6 4" />
+                  <path d="M6 11v9" />
+                  <path d="M18 11v9" />
+                </svg>
+              </span>
+              <span class="mobile-tabbar__label">ARCEP</span>
+            </a>
+          </li>
+          <li>
+            <a class="mobile-tabbar__link" href="#faq" data-section="faq">
+              <span class="mobile-tabbar__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3M12 17h.01" />
+                </svg>
+              </span>
+              <span class="mobile-tabbar__label">FAQ</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

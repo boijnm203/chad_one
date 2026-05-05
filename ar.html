@@ -1,0 +1,1334 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="منصة الكفاءات الوطنية التشادية Chad Talent Cloud — عرض المشروع"
+    />
+    <meta name="theme-color" content="#0f172a" />
+    <title>منصة الكفاءات الوطنية التشادية | Chad Talent Cloud</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,500;0,9..40,700;1,9..40,500&family=Tajawal:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="alternate" hreflang="fr" href="index.html" />
+    <link rel="alternate" hreflang="ar" href="ar.html" />
+  </head>
+  <body>
+    <!-- المرحلة 1: هوية علم تشاد + Header + Hero + Trust -->
+    <header class="site-header" role="banner">
+      <div class="container site-header__inner">
+        <a class="brand" href="ar.html" aria-label="الرئيسية — منصة الكفاءات الوطنية التشادية">
+          <span class="brand__mark" aria-hidden="true">CTC</span>
+          <span class="brand__text">
+            <span class="brand__name-ar">منصة الكفاءات الوطنية التشادية</span>
+            <span class="brand__name-en">Chad Talent Cloud</span>
+          </span>
+        </a>
+        <nav id="primary-nav" class="nav-main" aria-label="التنقل الرئيسي">
+          <a href="#vision">الرؤية</a>
+          <a href="#arcep-authority">الهيئة الراعية</a>
+          <a href="#modules">الأقسام</a>
+          <a href="#institutions-portal">للمؤسسات</a>
+          <a href="#rollout">الانتشار</a>
+          <a href="#faq">الأسئلة</a>
+        </nav>
+        <div class="site-header__actions">
+          <a
+            class="lang-switch"
+            href="index.html"
+            hreflang="fr"
+            lang="fr"
+            aria-label="Consulter le site en français"
+            title="Version française"
+          >
+            <svg
+              class="lang-switch__icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="10" />
+              <path d="M2 12h20" />
+              <path
+                d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+              />
+            </svg>
+            <span class="lang-switch__label">Français</span>
+          </a>
+          <a class="btn btn--primary site-header__cta" href="#user-journey">
+            <span class="site-header__cta-text site-header__cta-text--full">انضم للمنصة</span>
+            <span class="site-header__cta-text site-header__cta-text--short" aria-hidden="true">انضم</span>
+          </a>
+          <button
+            type="button"
+            class="nav-toggle"
+            id="nav-toggle"
+            aria-expanded="false"
+            aria-controls="primary-nav"
+            aria-label="فتح القائمة"
+          >
+            <span class="nav-toggle__bar" aria-hidden="true"></span>
+            <span class="nav-toggle__bar" aria-hidden="true"></span>
+            <span class="nav-toggle__bar" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
+
+    <main id="main">
+      <section id="hero" class="hero" aria-labelledby="hero-title">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <div class="container hero__grid">
+          <div class="hero__content">
+            <p class="hero__eyebrow">منصة وطنية رقمية — إشراف حكومي</p>
+            <h1 id="hero-title" class="hero__title">
+              كفاءات تشاد… قوة الدولة القادمة
+            </h1>
+            <p class="hero__lead">
+              منصة تجمع التوظيف والتقييم والتوثيق ودعم المشاريع في نظام واحد:
+              <strong>نظام سيادي لإدارة رأس المال البشري في الدولة</strong> — ليست
+              مجرد منصة وظائف.
+            </p>
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="#discover">اكتشف المنصة</a>
+              <a class="btn btn--ghost" href="#institutions-portal">بوابة المؤسسات</a>
+            </div>
+            <blockquote id="vision" class="hero__quote" cite="#vision">
+              تحويل الكفاءات التشادية من طاقات غير مرئية إلى قوة وطنية منظمة
+              تقود الاقتصاد الرقمي والتنمية في البلاد.
+              <cite>— الرؤية</cite>
+            </blockquote>
+          </div>
+          <aside class="hero__panel" aria-labelledby="mission-panel">
+            <h2 id="mission-panel" class="hero__panel-title">المهمة الأساسية</h2>
+            <ul class="hero__panel-list">
+              <li>اكتشاف الكفاءات في جميع أنحاء تشاد</li>
+              <li>توثيق المهارات والخبرات بشكل رسمي</li>
+              <li>ربط الكفاءات بالوظائف والفرص مباشرة</li>
+              <li>دعم المشاريع والأفكار الرقمية</li>
+              <li>تقليل البطالة وتحفيز الاقتصاد</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section class="trust" aria-label="مؤشرات الثقة">
+        <div class="container">
+          <div class="trust__inner">
+            <div class="trust__item">
+              <strong>إشراف حكومي</strong>
+              <span>إطار رسمي لتوثيق الكفاءات والفرص</span>
+            </div>
+            <div class="trust__item">
+              <strong>توثيق رسمي</strong>
+              <span>شهادات وخبرات وتقييم معتمد من المنصة</span>
+            </div>
+            <div class="trust__item">
+              <strong>ربط بالوظائف</strong>
+              <span>حكومة وشركات وترشيح ذكي للكفاءات</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="leadership-vision"
+        class="leadership-vision"
+        dir="rtl"
+        lang="ar"
+        aria-labelledby="leadership-vision-title"
+      >
+        <div class="container leadership-vision__inner">
+          <header class="leadership-vision__section-head">
+            <p class="leadership-vision__eyebrow">منصة وطنية</p>
+            <h2 id="leadership-vision-title" class="leadership-vision__headline">
+              الرؤية القيادية
+              <span class="leadership-vision__headline-sub">بقيادة الوزير</span>
+            </h2>
+          </header>
+
+          <div class="leadership-vision__grid">
+            <div class="leadership-vision__identity">
+              <figure class="leadership-vision__portrait">
+                <img
+                  src="images/minister-haliki-choua-mahamat.jpg"
+                  alt="حليكي شوا محمات، وزير الاتصالات والاقتصاد الرقمي والرقمنة"
+                  width="480"
+                  height="386"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption class="leadership-vision__photo-credit">
+                  صورة: تغطية ARTAC (regulationartac.org)
+                </figcaption>
+              </figure>
+              <h3 class="leadership-vision__name">حليكي شوا محمات</h3>
+              <p class="leadership-vision__role">
+                وزير الاتصالات والاقتصاد الرقمي والرقمنة
+              </p>
+              <p class="leadership-vision__tagline">قيادة التحوّل الرقمي في تشاد</p>
+            </div>
+
+            <ul class="leadership-vision__pillars">
+              <li>
+                <article class="leadership-vision__card">
+                  <div class="leadership-vision__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="5" r="2.5" />
+                      <circle cx="6" cy="18" r="2.5" />
+                      <circle cx="18" cy="18" r="2.5" />
+                      <path d="M12 7.5v3l-5 6M12 10.5l5 6M6 18h12" />
+                    </svg>
+                  </div>
+                  <h4 class="leadership-vision__card-title">تمكين الكفاءات الوطنية</h4>
+                  <p class="leadership-vision__card-text">
+                    تحويل المهارات المخفية إلى ثروات وطنية مرئية وملموسة.
+                  </p>
+                </article>
+              </li>
+              <li>
+                <article class="leadership-vision__card">
+                  <div class="leadership-vision__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="10" />
+                      <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+                      <path d="M2 12h20" />
+                    </svg>
+                  </div>
+                  <h4 class="leadership-vision__card-title">التحوّل الرقمي</h4>
+                  <p class="leadership-vision__card-text">
+                    بناء حكومة رقمية مترابطة وفعّالة وشفافة لخدمة المواطن والدولة.
+                  </p>
+                </article>
+              </li>
+              <li>
+                <article class="leadership-vision__card">
+                  <div class="leadership-vision__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z" />
+                      <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z" />
+                      <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0" />
+                      <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" />
+                    </svg>
+                  </div>
+                  <h4 class="leadership-vision__card-title">تسارع النمو الاقتصادي</h4>
+                  <p class="leadership-vision__card-text">
+                    تحويل الابتكار والمهارات إلى وظائف وشركات ناشئة ونمو اقتصادي مستدام.
+                  </p>
+                </article>
+              </li>
+            </ul>
+          </div>
+
+          <blockquote class="leadership-vision__quote">
+            <p>
+              «مستقبل تشاد في أبنائها. مهمتنا أن نكتشف كل كفاءة ونُمكّنها ونرفعها.»
+            </p>
+          </blockquote>
+
+          <div class="leadership-vision__actions">
+            <a class="leadership-vision__cta" href="#discover">اكتشف الكفاءات الوطنية</a>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="arcep-authority"
+        class="authority-arcep"
+        aria-labelledby="arcep-title"
+        lang="ar"
+      >
+        <div class="container">
+          <header class="section-head section-head--center">
+            <p class="section-eyebrow">الجهة المنظّمة للقطاع</p>
+            <h2 id="arcep-title" class="section-title">
+              هيئة تنظيم الاتصالات الإلكترونية والبريد (تشاد)
+            </h2>
+            <p class="section-lead section-lead--narrow">
+              <strong>ARCEP</strong> — الجهة العمومية المكلفة بتنظيم الاتصالات الإلكترونية والبريد في
+              الجمهورية؛ <strong>راعية مؤسسية</strong> لمنصة الكفاءات الوطنية في إطار تطوير الاقتصاد
+              الرقمي وضمان حوكمة القطاع.
+            </p>
+          </header>
+
+          <div class="authority-arcep__grid">
+            <div class="authority-arcep__card authority-arcep__card--intro glass-panel glass-panel--elevated">
+              <figure class="authority-arcep__emblem">
+                <img
+                  src="images/chad-coat-of-arms.png"
+                  alt="شعار جمهورية تشاد"
+                  width="200"
+                  height="175"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption>الشعار الرسمي للدولة — إطار سيادي للقطاع الوزاري</figcaption>
+              </figure>
+              <p class="authority-arcep__sigle" lang="fr">ARCEP</p>
+              <p class="authority-arcep__legal" lang="fr">
+                Autorité de Régulation des Communications Électroniques et des Postes (Tchad)
+              </p>
+              <p class="authority-arcep__emblem-credit">
+                شعار الجمهورية: ويكيميديا كومنز، ترخيص
+                <a
+                  href="https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Chad.svg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >CC BY 3.0</a>.
+              </p>
+              <p class="authority-arcep__summary">
+                مؤسسة إدارية عمومية تتمتع بشخصية معنوية واستقلال مالي وإداري في التسيير، وتعمل تحت
+                إشراف السلطة المكلفة بالبريد وتكنولوجيات المعلومات والاتصال — بما يتوافق مع المهام
+                الرسمية المنشورة للهيئة.
+              </p>
+              <a
+                class="authority-arcep__link"
+                href="https://arcep.td/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="الموقع الرسمي لهيئة ARCEP، يفتح في نافذة جديدة"
+              >
+                الموقع الرسمي — arcep.td
+              </a>
+            </div>
+
+            <ul class="authority-arcep__missions" aria-label="أبرز المهام">
+              <li class="authority-arcep__mission glass-panel">
+                <span class="authority-arcep__mission-icon" aria-hidden="true">١</span>
+                <div>
+                  <h3 class="authority-arcep__mission-title">تنظيم القطاع</h3>
+                  <p>ضبط ومراقبة أنشطة مزودي خدمات الاتصالات الإلكترونية والبريد وحماية المستخدمين.</p>
+                </div>
+              </li>
+              <li class="authority-arcep__mission glass-panel">
+                <span class="authority-arcep__mission-icon" aria-hidden="true">٢</span>
+                <div>
+                  <h3 class="authority-arcep__mission-title">الموارد التقنية</h3>
+                  <p>إدارة الطيف الترددي ووضع الترقيم الوطني واعتماد التجهيزات والبنى التحتية.</p>
+                </div>
+              </li>
+              <li class="authority-arcep__mission glass-panel">
+                <span class="authority-arcep__mission-icon" aria-hidden="true">٣</span>
+                <div>
+                  <h3 class="authority-arcep__mission-title">الحكمة والتوازن</h3>
+                  <p>تسوية النزاعات بين المشغّلين والمستخدمين، وإبداء الرأي في التشريعات ذات الصلة،
+                    ودعم سياسات النفاذ الشامل للخدمات.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <address class="authority-arcep__contact glass-panel">
+            <strong class="authority-arcep__contact-label">التنسيق الرسمي</strong>
+            <p>
+              إن أردتم التنسيق المؤسسي مع الهيئة، يُرجى الرجوع إلى القنوات الرسمية المنشورة على موقعها:
+              N&apos;Djamena، شارع الجنرال داود سويمين، ص.ب ٥٨٠٨ — الهاتف:
+              <a href="tel:+23522521516">+235 22 52 15 16</a> /
+              <a href="tel:+23522521517">+235 22 52 15 17</a> — البريد:
+              <a href="mailto:info@arcep.td">info@arcep.td</a>
+            </p>
+          </address>
+
+          <p class="authority-arcep__disclaimer">
+            النص أعلاه يستند إلى تعريف الهيئة ومهامها كما توردها المصادر العامة؛ التفاصيل التعاقدية
+            والالتزامات الرسمية تُحدَّد بين الجهات المعنية عند الإطلاق.
+          </p>
+        </div>
+      </section>
+
+      <!-- المرحلة 2: السرد + شبكة الأقسام الستة -->
+      <section id="discover" class="story" aria-labelledby="story-title">
+        <div class="container">
+          <header class="section-head">
+            <p class="section-eyebrow">من الفكرة إلى الأثر الوطني</p>
+            <h2 id="story-title" class="section-title">خريطة واحدة للكفاءات… ومحرك للفرص</h2>
+            <p class="section-lead">
+              الرؤية الأعمق للمنصة: أن تصبح تشاد صاحبة <strong>خريطة رقمية شاملة</strong> لعقولها
+              وكفاءاتها، وتحويلها إلى محرك للتوظيف والابتكار والاستثمار.
+            </p>
+          </header>
+          <ol class="story__steps">
+            <li class="story-step story-step--problem">
+              <span class="story-step__label">الواقع</span>
+              <h3 class="story-step__title">طاقات غير مرئية</h3>
+              <p class="story-step__text">
+                كفاءات منتشرة في البلاد دون توثيق موحّد أو جسر رسمي يصلها بسوق العمل والفرص.
+              </p>
+            </li>
+            <li class="story-step story-step--bridge">
+              <span class="story-step__label">الحل</span>
+              <h3 class="story-step__title">منصة وطنية موحّدة</h3>
+              <p class="story-step__text">
+                توثيق المهارات والشهادات، وتقييم رسمي، ثم ربط المنظومة ببوابة المؤسسات والمشاريع.
+              </p>
+            </li>
+            <li class="story-step story-step--outcome">
+              <span class="story-step__label">النتيجة</span>
+              <h3 class="story-step__title">فرص وابتكار واستثمار</h3>
+              <p class="story-step__text">
+                وظائف حكومية وخاصة، ترشيح ذكي، ودعم أفكار قابلة للتنفيذ مع إحصاءات وطنية للقرار.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="modules" class="modules" aria-labelledby="modules-title">
+        <div class="container">
+          <header class="section-head section-head--center">
+            <p class="section-eyebrow">أقسام المنصة</p>
+            <h2 id="modules-title" class="section-title">ستة محاور في نظام واحد</h2>
+            <p class="section-lead section-lead--narrow">
+              التوظيف والتقييم والتوثيق ودعم المشاريع — تحت إشراف حكومي، لإدارة منظومة رأس المال البشري.
+            </p>
+          </header>
+          <div class="modules__grid">
+            <article id="module-profiles" class="module-card module-card--blue">
+              <span class="module-card__index" aria-hidden="true">١</span>
+              <h3 class="module-card__title">قسم الكفاءات</h3>
+              <p class="module-card__en">Talent Profiles</p>
+              <ul class="module-card__list">
+                <li>ملفات شخصية احترافية</li>
+                <li>توثيق الشهادات والخبرات</li>
+                <li>تقييم رسمي من المنصة</li>
+              </ul>
+              <p class="module-card__hint">
+                <a href="#talent-preview">معاينة الملف العام</a>
+              </p>
+            </article>
+            <article id="module-ranking" class="module-card module-card--yellow">
+              <span class="module-card__index" aria-hidden="true">٢</span>
+              <h3 class="module-card__title">تصنيف الكفاءات</h3>
+              <p class="module-card__en">National Ranking</p>
+              <ul class="module-card__list">
+                <li>أفضل الكفاءات في كل مجال</li>
+                <li>نظام نقاط ذكي</li>
+                <li>إبراز Top Talents وطنياً</li>
+              </ul>
+              <p class="module-card__hint">
+                <a href="#ranking-preview">معاينة التصنيف الوطني</a>
+              </p>
+            </article>
+            <article id="module-jobs" class="module-card module-card--red">
+              <span class="module-card__index" aria-hidden="true">٣</span>
+              <h3 class="module-card__title">الوظائف والفرص</h3>
+              <p class="module-card__en">Jobs &amp; Opportunities</p>
+              <ul class="module-card__list">
+                <li>وظائف حكومية وشركات</li>
+                <li>فرص موثّقة في مكان واحد</li>
+                <li>ترشيح تلقائي للكفاءات</li>
+              </ul>
+            </article>
+            <article id="module-innovation" class="module-card module-card--blue">
+              <span class="module-card__index" aria-hidden="true">٤</span>
+              <h3 class="module-card__title">المشاريع</h3>
+              <p class="module-card__en">Innovation Hub</p>
+              <ul class="module-card__list">
+                <li>استقبال أفكار المشاريع</li>
+                <li>تقييم من الجهة المشرفة ودعم القابل للتنفيذ</li>
+                <li>ربط أصحاب الأفكار بالمستثمرين</li>
+              </ul>
+              <p class="module-card__hint">
+                <a href="#projects-preview">معاينة قسم المشاريع</a>
+              </p>
+            </article>
+            <article id="module-institutions" class="module-card module-card--yellow">
+              <span class="module-card__index" aria-hidden="true">٥</span>
+              <h3 class="module-card__title">بوابة المؤسسات</h3>
+              <p class="module-card__en">Institutions Portal</p>
+              <ul class="module-card__list">
+                <li>وصول مباشر لأفضل الكفاءات</li>
+                <li>أدوات بحث متقدمة</li>
+                <li>توظيف أسرع وأكثر موثوقية</li>
+              </ul>
+              <p class="module-card__hint">
+                <a href="#institutions-portal">صفحة المؤسسات</a>
+              </p>
+            </article>
+            <article id="module-dashboard" class="module-card module-card--red">
+              <span class="module-card__index" aria-hidden="true">٦</span>
+              <h3 class="module-card__title">لوحة البيانات الوطنية</h3>
+              <p class="module-card__en">National Dashboard</p>
+              <ul class="module-card__list">
+                <li>إحصائيات البطالة واتجاهاتها</li>
+                <li>توزيع المهارات</li>
+                <li>تحليل سوق العمل لدعم القرار</li>
+              </ul>
+              <p class="module-card__hint">
+                <a href="#dashboard-preview">معاينة لوحة البيانات</a>
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- المرحلة 3: معاينة الملف العام للكفاءة -->
+      <section id="talent-preview" class="talent-preview" aria-labelledby="talent-preview-title">
+        <div class="container">
+          <header class="section-head section-head--center">
+            <p class="section-eyebrow">طريقة عرض الأفراد</p>
+            <h2 id="talent-preview-title" class="section-title">الملف العام للكفاءة</h2>
+            <p class="section-lead section-lead--narrow">
+              يتحول الملف إلى <strong>علامة احترافية معترف بها رسمياً</strong> — صورة، نبذة، مهارات،
+              خبرات، مشاريع، وشارة توثيق من المنصة.
+            </p>
+          </header>
+
+          <div class="talent-preview__shell">
+            <article class="profile-card" aria-label="نموذج معاينة لملف كفاءة">
+              <header class="profile-card__top">
+                <div class="profile-card__avatar" aria-hidden="true">
+                  <span class="profile-card__initials">م‌ح</span>
+                </div>
+                <div class="profile-card__identity">
+                  <div class="profile-card__name-row">
+                    <h3 class="profile-card__name">محمد حسين إدريس</h3>
+                    <span class="profile-card__badge" title="حساب موثّق من المنصة">موثّق</span>
+                  </div>
+                  <p class="profile-card__role">مهندس برمجيات · أمن المعلومات</p>
+                  <p class="profile-card__score">
+                    <span class="profile-card__score-label">تقييم المنصة</span>
+                    <span class="profile-card__score-value" aria-label="تقييم 4 ونصف من 5">4.5 / 5</span>
+                  </p>
+                </div>
+              </header>
+
+              <p class="profile-card__bio">
+                خبرة في بناء أنظمة الويب والخدمات السحابية، مع اهتمام بتوطين الحلول الرقمية وربطها
+                باحتياجات المؤسسات الحكومية والشركات.
+              </p>
+
+              <section class="profile-card__block" aria-labelledby="skills-heading">
+                <h4 id="skills-heading" class="profile-card__block-title">المهارات</h4>
+                <ul class="profile-card__tags">
+                  <li><span class="tag">TypeScript</span></li>
+                  <li><span class="tag">Node.js</span></li>
+                  <li><span class="tag">أمن المعلومات</span></li>
+                  <li><span class="tag">إدارة المنتجات</span></li>
+                </ul>
+              </section>
+
+              <section class="profile-card__block" aria-labelledby="exp-heading">
+                <h4 id="exp-heading" class="profile-card__block-title">خبرات موثّقة</h4>
+                <ul class="profile-card__timeline">
+                  <li>
+                    <span class="profile-card__timeline-org">مؤسسة وطنية — تقنية</span>
+                    <span class="profile-card__timeline-meta">2022 — الآن · مهندس أول</span>
+                  </li>
+                  <li>
+                    <span class="profile-card__timeline-org">مشروع رقمي مشترك</span>
+                    <span class="profile-card__timeline-meta">2020 — 2022 · مطوّر</span>
+                  </li>
+                </ul>
+              </section>
+
+              <section class="profile-card__block" aria-labelledby="projects-heading">
+                <h4 id="projects-heading" class="profile-card__block-title">مشاريع</h4>
+                <ul class="profile-card__projects">
+                  <li>
+                    <span class="profile-card__project-name">بوابة خدمات داخلية</span>
+                    <span class="profile-card__project-pill">جاهز للتوسع</span>
+                  </li>
+                  <li>
+                    <span class="profile-card__project-name">منصة تتبّع المؤشرات</span>
+                    <span class="profile-card__project-pill">نموذج أولي</span>
+                  </li>
+                </ul>
+              </section>
+
+              <footer class="profile-card__footer">
+                <p class="profile-card__footnote">
+                  البيانات المعروضة <strong>نموذج لعرض التصميم</strong> وليست بيانات حقيقية.
+                </p>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- المرحلة 4: معاينة التصنيف الوطني — Top Talents -->
+      <section
+        id="ranking-preview"
+        class="ranking-preview"
+        aria-labelledby="ranking-title"
+        data-ranking-tabs
+      >
+        <div class="container">
+          <header class="section-head section-head--center">
+            <p class="section-eyebrow">قسم تصنيف الكفاءات</p>
+            <h2 id="ranking-title" class="section-title">أفضل الكفاءات في تشاد — حسب المجال</h2>
+            <p class="section-lead section-lead--narrow">
+              نظام <strong>نقاط ذكي</strong> يجمع التوثيق والأداء والفرص لإبراز
+              <strong>Top Talents</strong> على مستوى الدولة — المعطيات أدناه <strong>للعرض التجريبي فقط</strong>.
+            </p>
+          </header>
+
+          <div class="ranking-preview__shell">
+            <div class="tabs" role="tablist" aria-label="اختيار المجال">
+              <button
+                type="button"
+                class="tabs__tab"
+                role="tab"
+                id="tab-tech"
+                aria-selected="true"
+                aria-controls="panel-tech"
+                tabindex="0"
+              >
+                تقنية ومعلوماتية
+              </button>
+              <button
+                type="button"
+                class="tabs__tab"
+                role="tab"
+                id="tab-health"
+                aria-selected="false"
+                aria-controls="panel-health"
+                tabindex="-1"
+              >
+                صحة
+              </button>
+              <button
+                type="button"
+                class="tabs__tab"
+                role="tab"
+                id="tab-eng"
+                aria-selected="false"
+                aria-controls="panel-eng"
+                tabindex="-1"
+              >
+                هندسة
+              </button>
+              <button
+                type="button"
+                class="tabs__tab"
+                role="tab"
+                id="tab-biz"
+                aria-selected="false"
+                aria-controls="panel-biz"
+                tabindex="-1"
+              >
+                إدارة وأعمال
+              </button>
+            </div>
+
+            <div
+              class="tabs__panel"
+              role="tabpanel"
+              id="panel-tech"
+              aria-labelledby="tab-tech"
+            >
+              <ol class="leaderboard">
+                <li class="leaderboard__row leaderboard__row--rank1">
+                  <span class="leaderboard__rank" aria-label="المركز الأول">١</span>
+                  <div class="leaderboard__body">
+                    <span class="leaderboard__name">محمد حسين إدريس</span>
+                    <span class="leaderboard__meta">هندسة برمجيات · موثّق</span>
+                  </div>
+                  <span class="leaderboard__points"><span class="leaderboard__points-num">912</span> نقطة</span>
+                </li>
+                <li class="leaderboard__row leaderboard__row--rank2">
+                  <span class="leaderboard__rank" aria-label="المركز الثاني">٢</span>
+                  <div class="leaderboard__body">
+                    <span class="leaderboard__name">فاطمة عبد الله</span>
+                    <span class="leaderboard__meta">تحليل بيانات · شهادات معتمدة</span>
+                  </div>
+                  <span class="leaderboard__points"><span class="leaderboard__points-num">889</span> نقطة</span>
+                </li>
+                <li class="leaderboard__row leaderboard__row--rank3">
+                  <span class="leaderboard__rank" aria-label="المركز الثالث">٣</span>
+                  <div class="leaderboard__body">
+                    <span class="leaderboard__name">يوسف محمود</span>
+                    <span class="leaderboard__meta">بنية تحتية سحابية</span>
+                  </div>
+                  <span class="leaderboard__points"><span class="leaderboard__points-num">871</span> نقطة</span>
+                </li>
+                <li class="leaderboard__row">
+                  <span class="leaderboard__rank">٤</span>
+                  <div class="leaderboard__body">
+                    <span class="leaderboard__name">آمنة سليمان</span>
+                    <span class="leaderboard__meta">أمن معلومات</span>
+                  </div>
+                  <span class="leaderboard__points"><span class="leaderboard__points-num">854</span> نقطة</span>
+                </li>
+                <li class="leaderboard__row">
+                  <span class="leaderboard__rank">٥</span>
+                  <div class="leaderboard__body">
+                    <span class="leaderboard__name">حسن عمر</span>
+                    <span class="leaderboard__meta">تطوير ويب كامل</span>
+                  </div>
+                  <span class="leaderboard__points"><span class="leaderboard__points-num">840</span> نقطة</span>
+                </li>
+              </ol>
+            </div>
+
+            <div
+              class="tabs__panel"
+              role="tabpanel"
+              id="panel-health"
+              aria-labelledby="tab-health"
+              hidden
+            >
+              <ol class="leaderboard">
+                <li class="leaderboard__row leaderboard__row--rank1">
+                  <span class="leaderboard__rank">١</span>
+                  <div class="leaderboard__body">
+                    <span class="leaderboard__name">نور الدين مصطفى</span>
+                    <span class="leaderboard__meta">طب عام · مجتمعي</span>
+                  </div>
+                  <span class="leaderboard__points"><span class="leaderboard__points-num">905</span> نقطة</span>
+                </li>
+                <li class="leaderboard__row leaderboard__row--rank2">
+                  <span class="leaderboard__rank">٢</span>
+                  <div class="leaderboard__body">
+                    <span class="leaderboard__name">مريم إبراهيم</span>
+                    <span class="leaderboard__meta">تمريض · خبرة مستشفيات</span>
+                  </div>
+                  <span class="leaderboard__points"><span class="leaderboard__points-num">891</span> نقطة</span>
+                </li>
+                <li class="leaderboard__row leaderboard__row--rank3">
+                  <span class="leaderboard__rank">٣</span>
+                  <div class="leaderboard__body">
+                    <span class="leaderboard__name">عبد الرحمن يحيى</span>
+                    <span class="leaderboard__meta">صحة عامة</span>
+                  </div>
+                  <span class="leaderboard__points"><span class="leaderboard__points-num">876</span> نقطة</span>
+                </li>
+                <li class="leaderboard__row">
+                  <span class="leaderboard__rank">٤</span>
+                  <div class="leaderboard__body">
+                    <span class="leaderboard__name">زينب محمد</span>
+                    <span class="leaderboard__meta">مختبرات</span>
+                  </div>
+                  <span class="leaderboard__points"><span class="leaderboard__points-num">862</span> نقطة</span>
+                </li>
+              </ol>
+            </div>
+
+            <div
+              class="tabs__panel"
+              role="tabpanel"
+              id="panel-eng"
+              aria-labelledby="tab-eng"
+              hidden
+            >
+              <ol class="leaderboard">
+                <li class="leaderboard__row leaderboard__row--rank1">
+                  <span class="leaderboard__rank">١</span>
+                  <div class="leaderboard__body">
+                    <span class="leaderboard__name">خليل أدم</span>
+                    <span class="leaderboard__meta">هندسة مدنية · مشاريع بنى تحتية</span>
+                  </div>
+                  <span class="leaderboard__points"><span class="leaderboard__points-num">898</span> نقطة</span>
+                </li>
+                <li class="leaderboard__row leaderboard__row--rank2">
+                  <span class="leaderboard__rank">٢</span>
+                  <div class="leaderboard__body">
+                    <span class="leaderboard__name">سارة محجوب</span>
+                    <span class="leaderboard__meta">هندسة كهربائية</span>
+                  </div>
+                  <span class="leaderboard__points"><span class="leaderboard__points-num">884</span> نقطة</span>
+                </li>
+                <li class="leaderboard__row leaderboard__row--rank3">
+                  <span class="leaderboard__rank">٣</span>
+                  <div class="leaderboard__body">
+                    <span class="leaderboard__name">إدريس حبيب</span>
+                    <span class="leaderboard__meta">هندسة ميكانيكية</span>
+                  </div>
+                  <span class="leaderboard__points"><span class="leaderboard__points-num">869</span> نقطة</span>
+                </li>
+              </ol>
+            </div>
+
+            <div
+              class="tabs__panel"
+              role="tabpanel"
+              id="panel-biz"
+              aria-labelledby="tab-biz"
+              hidden
+            >
+              <ol class="leaderboard">
+                <li class="leaderboard__row leaderboard__row--rank1">
+                  <span class="leaderboard__rank">١</span>
+                  <div class="leaderboard__body">
+                    <span class="leaderboard__name">أحمد التجاني</span>
+                    <span class="leaderboard__meta">إدارة مشاريع · PMP</span>
+                  </div>
+                  <span class="leaderboard__points"><span class="leaderboard__points-num">901</span> نقطة</span>
+                </li>
+                <li class="leaderboard__row leaderboard__row--rank2">
+                  <span class="leaderboard__rank">٢</span>
+                  <div class="leaderboard__body">
+                    <span class="leaderboard__name">هدى عثمان</span>
+                    <span class="leaderboard__meta">مالية وتحليل</span>
+                  </div>
+                  <span class="leaderboard__points"><span class="leaderboard__points-num">887</span> نقطة</span>
+                </li>
+                <li class="leaderboard__row leaderboard__row--rank3">
+                  <span class="leaderboard__rank">٣</span>
+                  <div class="leaderboard__body">
+                    <span class="leaderboard__name">معاذ فضل</span>
+                    <span class="leaderboard__meta">تسويق رقمي</span>
+                  </div>
+                  <span class="leaderboard__points"><span class="leaderboard__points-num">873</span> نقطة</span>
+                </li>
+                <li class="leaderboard__row">
+                  <span class="leaderboard__rank">٤</span>
+                  <div class="leaderboard__body">
+                    <span class="leaderboard__name">ليلى موسى</span>
+                    <span class="leaderboard__meta">موارد بشرية</span>
+                  </div>
+                  <span class="leaderboard__points"><span class="leaderboard__points-num">858</span> نقطة</span>
+                </li>
+              </ol>
+            </div>
+          </div>
+
+          <p class="ranking-preview__disclaimer">
+            الترتيب والنقاط هنا <strong>للتوضيح البصري</strong>؛ التصنيف الفعلي يعتمد على سياسات المنصة
+            والبيانات الموثّقة عند الإطلاق.
+          </p>
+        </div>
+      </section>
+
+      <!-- المرحلة 5: المشاريع — Innovation Hub -->
+      <section id="projects-preview" class="projects-preview" aria-labelledby="projects-title">
+        <div class="container">
+          <header class="section-head section-head--center">
+            <p class="section-eyebrow">قسم المشاريع</p>
+            <h2 id="projects-title" class="section-title">Innovation Hub — من الفكرة إلى التنفيذ</h2>
+            <p class="section-lead section-lead--narrow">
+              استقبال الأفكار، تقييمها من الجهة المشرفة، دعم ما يصلح للتنفيذ، وربط أصحاب المشاريع
+              بالمستثمرين — المعروض <strong>نموذج عرض فقط</strong>.
+            </p>
+          </header>
+
+          <div class="projects-preview__block">
+            <h3 class="projects-preview__subtitle">أفضل المشاريع الوطنية</h3>
+            <div class="project-grid">
+              <article class="project-card">
+                <h4 class="project-card__title">منصة خدمات بلدية موحّدة</h4>
+                <p class="project-card__desc">
+                  تجميع طلبات المواطنين وتتبّع المعالجة مع لوحة مؤشرات للإدارة المحلية.
+                </p>
+                <p class="project-card__owner"><span>صاحب المشروع:</span> فريق «مدن أذكى»</p>
+                <div class="project-card__pills">
+                  <span class="pill pill--phase pill--ready">جاهز للتوسع</span>
+                  <span class="pill pill--support pill--supported">مدعوم</span>
+                </div>
+              </article>
+              <article class="project-card">
+                <h4 class="project-card__title">تطبيق تتبّع الأسعار والأسواق</h4>
+                <p class="project-card__desc">
+                  بيانات أساسية للمواد الغذائية مع تنبيهات للأسرة والتجار في المناطق الحضرية.
+                </p>
+                <p class="project-card__owner"><span>صاحب المشروع:</span> آمنة كوليبالي</p>
+                <div class="project-card__pills">
+                  <span class="pill pill--phase pill--prototype">نموذج أولي</span>
+                  <span class="pill pill--support pill--review">قيد الدراسة</span>
+                </div>
+              </article>
+              <article class="project-card">
+                <h4 class="project-card__title">شبكة إنذار مبكر محليّة</h4>
+                <p class="project-card__desc">
+                  قنوات رسائل منخفضة التكلفة لتحذير المجتمعات من مخاطر مناخية متوقعة.
+                </p>
+                <p class="project-card__owner"><span>صاحب المشروع:</span> تعاونية شباب انجمينا</p>
+                <div class="project-card__pills">
+                  <span class="pill pill--phase pill--idea">فكرة</span>
+                  <span class="pill pill--support pill--supported">مدعوم</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="projects-preview__block projects-preview__block--invest">
+            <h3 class="projects-preview__subtitle">مشاريع قيد الاستثمار</h3>
+            <p class="projects-preview__intro">
+              مشاريع مختارة لربطها بالمستثمرين بعد المراجعة — الحالة هنا <strong>عرض تصميمي</strong>.
+            </p>
+            <div class="project-grid">
+              <article class="project-card project-card--accent">
+                <h4 class="project-card__title">وحدة تحلية صغيرة تعمل بالطاقة الشمسية</h4>
+                <p class="project-card__desc">
+                  حلول مياه للمجتمعات النائية مع صيانة محلية وتدريب فنيين شباب.
+                </p>
+                <p class="project-card__owner"><span>صاحب المشروع:</span> مؤسسة تضامن بيئي</p>
+                <div class="project-card__pills">
+                  <span class="pill pill--phase pill--prototype">نموذج أولي</span>
+                  <span class="pill pill--support pill--review">قيد الدراسة</span>
+                </div>
+              </article>
+              <article class="project-card project-card--accent">
+                <h4 class="project-card__title">مركز تعليم رقمي متنقل</h4>
+                <p class="project-card__desc">
+                  حافلة مجهزة لورش برمجة ولغات للطلاب خارج المراكز الحضرية الكبرى.
+                </p>
+                <p class="project-card__owner"><span>صاحب المشروع:</span> جمعية أولياء وجامعة شراكة</p>
+                <div class="project-card__pills">
+                  <span class="pill pill--phase pill--idea">فكرة</span>
+                  <span class="pill pill--support pill--review">قيد الدراسة</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <p class="projects-preview__disclaimer">
+            أسماء المشاريع والفرق <strong>وهمية للعرض</strong>. المراحل وحالة الدعم تُعرض كما ستظهر في
+            الواجهة بعد اعتماد المحتوى الرسمي.
+          </p>
+        </div>
+      </section>
+
+      <!-- المرحلة 6: لوحة البيانات الوطنية — معاينة -->
+      <section id="dashboard-preview" class="dashboard-preview" aria-labelledby="dashboard-title">
+        <div class="container">
+          <header class="section-head section-head--center">
+            <p class="section-eyebrow">لوحة البيانات الوطنية</p>
+            <h2 id="dashboard-title" class="section-title">مؤشرات وطنية لدعم القرار</h2>
+            <p class="section-lead section-lead--narrow">
+              إحصاءات البطالة، توزيع المهارات، واتجاهات سوق العمل — المعروض <strong>أرقام تجريبية للعرض
+              التصميمي</strong> وليست بيانات رسمية.
+            </p>
+          </header>
+
+          <div class="dashboard-preview__kpis" role="list">
+            <article class="dash-stat dash-stat--blue" role="listitem">
+              <h3 class="dash-stat__label">معدل البطالة (نموذج)</h3>
+              <p class="dash-stat__value" aria-label="واحد فاصل واحد من عشرة بالمائة">1.1%</p>
+              <p class="dash-stat__hint">اتجاه ربع سنوي ↓</p>
+            </article>
+            <article class="dash-stat dash-stat--yellow" role="listitem">
+              <h3 class="dash-stat__label">كفاءات موثّقة</h3>
+              <p class="dash-stat__value">12.4K</p>
+              <p class="dash-stat__hint">+8٪ عن الشهر السابق</p>
+            </article>
+            <article class="dash-stat dash-stat--red" role="listitem">
+              <h3 class="dash-stat__label">فرص وظائف مفتوحة</h3>
+              <p class="dash-stat__value">3.2K</p>
+              <p class="dash-stat__hint">حكومي وخاص</p>
+            </article>
+            <article class="dash-stat dash-stat--neutral" role="listitem">
+              <h3 class="dash-stat__label">مشاريع تحت الدراسة</h3>
+              <p class="dash-stat__value">186</p>
+              <p class="dash-stat__hint">في Innovation Hub</p>
+            </article>
+          </div>
+
+          <div class="dashboard-preview__charts">
+            <div class="dash-panel">
+              <h3 class="dash-panel__title">توزيع المهارات المسجّلة (نموذج)</h3>
+              <ul class="dash-bars" aria-label="توزيع نسبي للمجالات">
+                <li class="dash-bars__row">
+                  <span class="dash-bars__name">تقنية ومعلوماتية</span>
+                  <span class="dash-bars__track"
+                    ><span class="dash-bars__fill dash-bars__fill--blue" style="width: 34%"></span
+                  ></span>
+                  <span class="dash-bars__pct">34٪</span>
+                </li>
+                <li class="dash-bars__row">
+                  <span class="dash-bars__name">هندسة وبناء</span>
+                  <span class="dash-bars__track"
+                    ><span class="dash-bars__fill dash-bars__fill--red" style="width: 22%"></span
+                  ></span>
+                  <span class="dash-bars__pct">22٪</span>
+                </li>
+                <li class="dash-bars__row">
+                  <span class="dash-bars__name">صحة واجتماعي</span>
+                  <span class="dash-bars__track"
+                    ><span class="dash-bars__fill dash-bars__fill--yellow" style="width: 18%"></span
+                  ></span>
+                  <span class="dash-bars__pct">18٪</span>
+                </li>
+                <li class="dash-bars__row">
+                  <span class="dash-bars__name">تعليم وتدريب</span>
+                  <span class="dash-bars__track"
+                    ><span class="dash-bars__fill dash-bars__fill--blue" style="width: 15%"></span
+                  ></span>
+                  <span class="dash-bars__pct">15٪</span>
+                </li>
+                <li class="dash-bars__row">
+                  <span class="dash-bars__name">إدارة وأعمال</span>
+                  <span class="dash-bars__track"
+                    ><span class="dash-bars__fill dash-bars__fill--muted" style="width: 11%"></span
+                  ></span>
+                  <span class="dash-bars__pct">11٪</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="dash-panel">
+              <h3 class="dash-panel__title">اتجاه البطالة — أشهر (نموذج)</h3>
+              <div class="dash-trend" role="img" aria-label="أعمدة تمثل نسباً تجريبية لثلاثة أشهر">
+                <div class="dash-trend__item">
+                  <div class="dash-trend__bar-wrap">
+                    <span class="dash-trend__bar" style="height: 72%"></span>
+                  </div>
+                  <span class="dash-trend__month">الشهر 1</span>
+                </div>
+                <div class="dash-trend__item">
+                  <div class="dash-trend__bar-wrap">
+                    <span class="dash-trend__bar" style="height: 65%"></span>
+                  </div>
+                  <span class="dash-trend__month">الشهر 2</span>
+                </div>
+                <div class="dash-trend__item">
+                  <div class="dash-trend__bar-wrap">
+                    <span class="dash-trend__bar dash-trend__bar--current" style="height: 58%"></span>
+                  </div>
+                  <span class="dash-trend__month">الشهر 3</span>
+                </div>
+              </div>
+              <p class="dash-panel__caption">يُقصد بالارتفاع هنا «حجم المؤشر المعروض» وليس مقياساً رسمياً.</p>
+            </div>
+          </div>
+
+          <aside class="dash-insight" aria-label="ملخص تحليل سوق العمل">
+            <h3 class="dash-insight__title">تحليل سوق العمل (ملخص عرض)</h3>
+            <p class="dash-insight__text">
+              يمكن للوحة عرض فجوات المهارات حسب المنطقة، وربطها بفرص التدريب والتوظيف، لدعم قرارات
+              الوزارات والشركات والشركاء — النص تجريبي لشرح الغرض لا كتقرير فعلي.
+            </p>
+          </aside>
+
+          <p class="dashboard-preview__disclaimer">
+            جميع الأرقام والرسوم أعلاه <strong>وهمية للمعاينة</strong>. المصدر الرسمي للإحصاءات يُحدَّد عند
+            اعتماد المنصة وربطها بالجهات المختصة.
+          </p>
+        </div>
+      </section>
+
+      <!-- المرحلة 7: مسار المستخدم + بوابة المؤسسات -->
+      <section id="user-journey" class="user-journey" aria-labelledby="journey-title">
+        <div class="container">
+          <header class="section-head section-head--center">
+            <p class="section-eyebrow">مسار المستخدم</p>
+            <h2 id="journey-title" class="section-title">من التسجيل إلى الفرصة</h2>
+            <p class="section-lead section-lead--narrow">
+              مسار واضح للكفاءات: إنشاء ملف، ثم التوثيق والتقييم، ثم الوصول إلى الوظائف ودعم المشاريع ضمن
+              الإطار الرسمي للمنصة.
+            </p>
+          </header>
+          <ol class="journey__track">
+            <li class="journey__step journey__step--blue">
+              <span class="journey__step-num" aria-hidden="true">١</span>
+              <h3 class="journey__step-title">تسجيل الكفاءة</h3>
+              <p class="journey__step-text">
+                إنشاء ملف شخصي، إدخال الشهادات والخبرات، والبدء في مسار التوثيق حسب سياسات المنصة.
+              </p>
+            </li>
+            <li class="journey__step journey__step--yellow">
+              <span class="journey__step-num" aria-hidden="true">٢</span>
+              <h3 class="journey__step-title">توثيق وتقييم رسمي</h3>
+              <p class="journey__step-text">
+                مراجعة المستندات، تقييم من المنصة، وإظهار شارة «موثّق» عند استيفاء المعايير.
+              </p>
+            </li>
+            <li class="journey__step journey__step--red">
+              <span class="journey__step-num" aria-hidden="true">٣</span>
+              <h3 class="journey__step-title">فرص وظائف ومشاريع</h3>
+              <p class="journey__step-text">
+                ترشيح للوظائف الحكومية والخاصة، وتقديم أفكار المشاريع والربط بالمستثمرين عند الاكتمال.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="institutions-portal" class="institutions-portal" aria-labelledby="inst-portal-title">
+        <div class="container">
+          <div class="institutions-portal__layout">
+            <div class="institutions-portal__main">
+              <header class="section-head">
+                <p class="section-eyebrow">للمؤسسات والشركاء</p>
+                <h2 id="inst-portal-title" class="section-title">بوابة المؤسسات</h2>
+                <p class="section-lead">
+                  وصول مُنظَّم إلى الكفاءات الموثّقة، مع أدوات بحث وتصفية، لتسريع التوظيف مع خفض المخاطر
+                  على المؤسسة.
+                </p>
+              </header>
+              <ul class="institutions-portal__bullets">
+                <li>بحث متقدّم بالمجال، المنطقة، المستوى، وحالة التوثيق.</li>
+                <li>قوائم قصيرة «مرشّحة» وفق معايير الوظيفة والمنصة.</li>
+                <li>تتبّع حالة الطلبات وتوثيق الاتصالات ضمن إطار الحوكمة.</li>
+              </ul>
+              <div class="institutions-portal__cta">
+                <a class="btn btn--primary" href="mailto:contact@talent.td">اطلب عرضاً للجهات</a>
+                <a class="btn btn--ghost" href="#user-journey">رحلة الكفاءة في المنصة</a>
+              </div>
+              <p class="institutions-portal__note">
+                البريد أعلاه <strong>عنصر عرض</strong> — يُستبدل بعنوان رسمي عند الإطلاق.
+              </p>
+            </div>
+            <aside class="institutions-portal__aside" aria-label="مزايا للمؤسسات">
+              <div class="institutions-portal__card">
+                <h3 class="institutions-portal__card-title">وصول أسرع</h3>
+                <p class="institutions-portal__card-text">
+                  تقليل زمن التعاقد مع مرشّحين موثّقين ومُقيَّمين مسبقاً.
+                </p>
+              </div>
+              <div class="institutions-portal__card">
+                <h3 class="institutions-portal__card-title">قرار مبني على بيانات</h3>
+                <p class="institutions-portal__card-text">
+                  ربط اختيار الكفاءات بمؤشرات المنصة وليس بالاعتماد على السيرة فقط.
+                </p>
+              </div>
+              <div class="institutions-portal__card institutions-portal__card--flag">
+                <p class="institutions-portal__card-text institutions-portal__card-text--emph">
+                  منصة وطنية تحت إشراف حكومي — موثوقية للعلامة المؤسسية وللمجتمع.
+                </p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- المرحلة 8: خطة الانتشار + القيمة الوطنية -->
+      <section id="rollout" class="rollout" aria-labelledby="rollout-title">
+        <div class="container">
+          <header class="section-head section-head--center">
+            <p class="section-eyebrow">خطة الانتشار</p>
+            <h2 id="rollout-title" class="section-title">كيف تنتشر المنصة في تشاد</h2>
+            <p class="section-lead section-lead--narrow">
+              دمج بين الإعلام والجامعات والسوشيال ميديا والربط بالوظائف الرسمية — إطار عمل مقترح للعرض.
+            </p>
+          </header>
+          <div class="rollout__grid">
+            <article class="rollout__card rollout__card--blue">
+              <h3 class="rollout__card-title">حملات إعلامية</h3>
+              <p class="rollout__card-text">
+                رسائل مثل: «سجّل مهارتك وكن ضمن أفضل 100 في تشاد» لرفع الوعي وبناء الزخم الوطني.
+              </p>
+            </article>
+            <article class="rollout__card rollout__card--yellow">
+              <h3 class="rollout__card-title">الجامعات والتعليم</h3>
+              <p class="rollout__card-text">
+                تسجيل الطلاب والخريجين مباشرة في المنصة كقناة رسمية للكفاءات الصاعدة.
+              </p>
+            </article>
+            <article class="rollout__card rollout__card--red">
+              <h3 class="rollout__card-title">السوشيال ميديا</h3>
+              <p class="rollout__card-text">
+                إبراز أفضل الكفاءات أسبوعياً لتحفيز المشاركة والثقة في الشهادات الرقمية.
+              </p>
+            </article>
+            <article class="rollout__card rollout__card--neutral">
+              <h3 class="rollout__card-title">دعم حكومي</h3>
+              <p class="rollout__card-text">
+                ربط المنصة بالوظائف الرسمية وتدفّق الفرص الحكومية والشراكات المؤسسية.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="national-value" class="national-value" aria-labelledby="national-value-title">
+        <div class="container">
+          <div class="national-value__layout">
+            <div class="national-value__main">
+              <header class="section-head">
+                <p class="section-eyebrow">القيمة الوطنية</p>
+                <h2 id="national-value-title" class="section-title">لماذا يهمّ المشروع الوطن؟</h2>
+              </header>
+              <ul class="national-value__list">
+                <li>تقليل البطالة عبر ربط أوضح بين الكفاءات والفرص.</li>
+                <li>إبراز الكفاءات التشادية إقليمياً ودولياً.</li>
+                <li>جذب الاستثمار عبر مشاريع موثّقة وقابلة للتتبّع.</li>
+                <li>دعم الابتكار من خلال Innovation Hub والشركاء.</li>
+                <li>تحسين صورة الدولة بمنظومة رقمية شفافة وتحت إشراف حكومي.</li>
+              </ul>
+            </div>
+            <aside class="national-value__aside" aria-label="البعد السياسي والإعلامي">
+              <h3 class="national-value__aside-title">لماذا يظهر المشروع قوياً سياسياً؟</h3>
+              <ul class="national-value__aside-list">
+                <li>نتائج قابلة للقياس والعرض أمام الرأي العام.</li>
+                <li>خدمة الشباب كأكبر شريحة سكانية.</li>
+                <li>إنجازات يمكن إبرازها إعلامياً بصورة منتظمة.</li>
+              </ul>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- المرحلة 9: أسئلة شائعة -->
+      <section id="faq" class="faq" aria-labelledby="faq-title">
+        <div class="container">
+          <header class="section-head section-head--center">
+            <p class="section-eyebrow">شفافية</p>
+            <h2 id="faq-title" class="section-title">أسئلة شائعة</h2>
+            <p class="section-lead section-lead--narrow">
+              إجابات توضيحية للعرض؛ السياسات النهائية تُعلَن مع الإطلاق الرسمي.
+            </p>
+          </header>
+          <div class="faq__list">
+            <details class="faq__item">
+              <summary class="faq__question">من يملك بيانات الكفاء في المنصة؟</summary>
+              <div class="faq__answer">
+                <p>
+                  يبقى ملكية البيانات الشخصية للفرد ضمن الإطار القانوني المعتمد؛ المنصة تدوّن وتعرض وفق
+                  سياسات الخصوصية والاستخدام التي تُحدَّد من الجهة المشرفة.
+                </p>
+              </div>
+            </details>
+            <details class="faq__item">
+              <summary class="faq__question">كيف يتم التوثيق الرسمي للشهادات والخبرات؟</summary>
+              <div class="faq__answer">
+                <p>
+                  يمر الطلب عبر خطوات التحقق المعتمدة (مستندات، جهات إصدار، وأحياناً تحققاً مشتركاً مع
+                  المؤسسات) قبل إظهار حالة «موثّق» على الملف.
+                </p>
+              </div>
+            </details>
+            <details class="faq__item">
+              <summary class="faq__question">هل المشاركة في المنصة مجانية للأفراد؟</summary>
+              <div class="faq__answer">
+                <p>
+                  يُفترض أن تبقى تسجيل الكفاءات في متناول الجميع؛ أي رسوم أو خدمات اختيارية تُعلَن لاحقاً
+                  بقرار رسمي.
+                </p>
+              </div>
+            </details>
+            <details class="faq__item">
+              <summary class="faq__question">كيف تُحمى خصوصية البيانات؟</summary>
+              <div class="faq__answer">
+                <p>
+                  ضوابط وصول المؤسسات، سجلات النشاط، وتصميم يقلّل عرض البيانات الحساسة في الملف العام — مع
+                  تحديثات أمنية وفق أفضل الممارسات.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- المرحلة 10: التذييل -->
+    <footer class="site-footer" role="contentinfo">
+      <div class="site-footer__flag" aria-hidden="true"></div>
+      <div class="container site-footer__inner">
+        <div class="site-footer__brand">
+          <p class="site-footer__name-ar">منصة الكفاءات الوطنية التشادية</p>
+          <p class="site-footer__name-en">Chad Talent Cloud</p>
+        </div>
+        <nav class="site-footer__nav" aria-label="روابط التذييل">
+          <a href="#vision">الرؤية</a>
+          <a href="#modules">الأقسام</a>
+          <a href="#institutions-portal">المؤسسات</a>
+          <a href="#rollout">الانتشار</a>
+          <a href="#faq">الأسئلة</a>
+          <a href="#user-journey">انضم للمنصة</a>
+          <a href="index.html" hreflang="fr" lang="fr" class="footer-lang">
+            <svg
+              class="footer-lang__icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="10" />
+              <path d="M2 12h20" />
+              <path
+                d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+              />
+            </svg>
+            Français
+          </a>
+        </nav>
+        <p class="site-footer__legal">
+          <span class="site-footer__privacy">سياسة الخصوصية والشروط — قيد الإعداد رسمياً.</span>
+        </p>
+        <p class="site-footer__copy">
+          © <span>2026</span> منصة الكفاءات الوطنية التشادية. صفحة عرض للمشروع.
+        </p>
+      </div>
+    </footer>
+
+    <nav class="mobile-tabbar" id="mobile-tabbar" aria-label="التنقل السريع">
+      <div class="mobile-tabbar__panel">
+        <ul class="mobile-tabbar__list" role="list">
+          <li>
+            <a
+              class="mobile-tabbar__link"
+              href="#hero"
+              data-section="hero"
+            >
+              <span class="mobile-tabbar__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" />
+                </svg>
+              </span>
+              <span class="mobile-tabbar__label">الرؤية</span>
+            </a>
+          </li>
+          <li>
+            <a class="mobile-tabbar__link" href="#modules" data-section="modules">
+              <span class="mobile-tabbar__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="7" height="7" x="3" y="3" rx="1" />
+                  <rect width="7" height="7" x="14" y="3" rx="1" />
+                  <rect width="7" height="7" x="14" y="14" rx="1" />
+                  <rect width="7" height="7" x="3" y="14" rx="1" />
+                </svg>
+              </span>
+              <span class="mobile-tabbar__label">الأقسام</span>
+            </a>
+          </li>
+          <li>
+            <a class="mobile-tabbar__link" href="#talent-preview" data-section="talent-preview">
+              <span class="mobile-tabbar__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="8" r="4" />
+                  <path d="M4 20v-1a7 7 0 0 1 7-7 7 7 0 0 1 7 7v1" />
+                </svg>
+              </span>
+              <span class="mobile-tabbar__label">الكفاءات</span>
+            </a>
+          </li>
+          <li>
+            <a class="mobile-tabbar__link" href="#arcep-authority" data-section="arcep-authority">
+              <span class="mobile-tabbar__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M10 18v-7" />
+                  <path d="M14 18v-7" />
+                  <path d="M18 18v-7" />
+                  <path d="M6 18v-7" />
+                  <path d="M3 22h18" />
+                  <path d="m6 11 6-4 6 4" />
+                  <path d="M6 11v9" />
+                  <path d="M18 11v9" />
+                </svg>
+              </span>
+              <span class="mobile-tabbar__label">الهيئة</span>
+            </a>
+          </li>
+          <li>
+            <a class="mobile-tabbar__link" href="#faq" data-section="faq">
+              <span class="mobile-tabbar__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3M12 17h.01" />
+                </svg>
+              </span>
+              <span class="mobile-tabbar__label">أسئلة</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
